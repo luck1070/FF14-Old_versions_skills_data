@@ -18,9 +18,9 @@
                 <h3>パッチ 7.5（現行）</h3>
             </a>
 
-            <a>
+            <div class="version-card" style="opacity: 0.6; cursor: default;">
                 <h3>coming soon....</h3>
-            </a>
+            </div>
             <!--
             <a href="jobs.html?v=8.0" class="version-card">
                 <h3>パッチ 8.0（最新）</h3>
@@ -48,32 +48,54 @@
 
             <button id="job-gacha-btn" class="minigame-btn" onclick="drawRandomJob()">運命のジョブを引く</button>
             
-            <div id="job-gacha-result" class="minigame-result"></div>
+            <div id="job-gacha-result" class="minigame-result" style="display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; margin-top: 15px;"></div>
         </section>
     </main>
 
+    <!-- 権利表記フッター -->
+    <footer style="margin-top: 60px; padding: 20px 16px; border-top: 1px solid #2d3345; text-align: center; font-size: 11px; color: #9ba8b7;">
+        <p>記載されている会社名・製品名・システム名などは、各社の商標、または登録商標です。</p>
+        <p style="margin-top: 4px;">&copy; SQUARE ENIX</p>
+    </footer>
+
     <!-- ジョブガチャ用のJavaScript -->
     <script>
+        // 💡 アイコン画像を配置しているフォルダパス（環境に合わせて変更してください）
+        const iconBasePath = "assets/images/icons";
+
         const jobPools = {
             arr: [
-                "ナイト (PLD)", "戦士 (WAR)", "白魔道士 (WHM)", "学者 (SCH)", 
-                "モンク (MNK)", "竜騎士 (DRG)", "忍者 (NIN)", "吟遊詩人 (BRD)", 
-                "黒魔道士 (BLM)", "召喚士 (SMN)"
+                { id: "paladin", name: "ナイト (PLD)" },
+                { id: "warrior", name: "戦士 (WAR)" },
+                { id: "white_mage", name: "白魔道士 (WHM)" },
+                { id: "scholar", name: "学者 (SCH)" },
+                { id: "monk", name: "モンク (MNK)" },
+                { id: "dragoon", name: "竜騎士 (DRG)" },
+                { id: "ninja", name: "忍者 (NIN)" },
+                { id: "bard", name: "吟遊詩人 (BRD)" },
+                { id: "black_mage", name: "黒魔道士 (BLM)" },
+                { id: "summoner", name: "召喚士 (SMN)" }
             ],
             hw: [ // 蒼天で追加
-                "暗黒騎士 (DRK)", "占星術師 (AST)", "機工士 (MCH)"
+                { id: "dark_knight", name: "暗黒騎士 (DRK)" },
+                { id: "astrologian", name: "占星術師 (AST)" },
+                { id: "machinist", name: "機工士 (MCH)" }
             ],
             sb: [ // 紅蓮で追加
-                "侍 (SAM)", "赤魔道士 (RDM)"
+                { id: "samurai", name: "侍 (SAM)" },
+                { id: "red_mage", name: "赤魔道士 (RDM)" }
             ],
             shb: [ // 漆黒で追加
-                "ガンブレイカー (GNB)", "踊り子 (DNC)"
+                { id: "gunbreaker", name: "ガンブレイカー (GNB)" },
+                { id: "dancer", name: "踊り子 (DNC)" }
             ],
             ew: [ // 暁月で追加
-                "リーパー (RPR)", "賢者 (SGE)"
+                { id: "reaper", name: "リーパー (RPR)" },
+                { id: "sage", name: "賢者 (SGE)" }
             ],
             dt: [ // 黄金で追加
-                "ヴァイパー (VPR)", "ピクトマンサー (PCT)"
+                { id: "viper", name: "ヴァイパー (VPR)" },
+                { id: "pictomancer", name: "ピクトマンサー (PCT)" }
             ]
         };
 
@@ -92,15 +114,21 @@
             return available;
         }
 
+        // アイコン付きのHTMLを生成するヘルパー関数
+        function renderJobBadge(jobObj, isFinal = false) {
+            const imgHtml = `<img src="${iconBasePath}/${jobObj.id}.png" alt="" style="width: 28px; height: 28px; object-fit: contain;" onerror="this.onerror=null; this.style.display='none';">`;
+            if (isFinal) {
+                return `<span>🎯 運命のジョブ：</span>${imgHtml}<strong>【 ${jobObj.name} 】</strong>`;
+            }
+            return `${imgHtml}<span>${jobObj.name}</span>`;
+        }
+
         function drawRandomJob() {
             const resultDiv = document.getElementById("job-gacha-result");
             const btn = document.getElementById("job-gacha-btn");
             
-            // セレクトボックスから選択値を取得（デフォルトはすべての "dt"）
             const selectElement = document.getElementById("expansion-select");
             const currentExpansion = selectElement ? selectElement.value : "dt";
-            
-            // 進行度に応じたプールを取得
             const currentJobs = getAvailableJobs(currentExpansion);
 
             if (currentJobs.length === 0) {
@@ -114,13 +142,13 @@
             let count = 0;
             const interval = setInterval(() => {
                 const randomTempJob = currentJobs[Math.floor(Math.random() * currentJobs.length)];
-                resultDiv.textContent = randomTempJob;
+                resultDiv.innerHTML = renderJobBadge(randomTempJob, false);
                 count++;
                 
                 if (count > 30) {
                     clearInterval(interval);
                     const finalJob = currentJobs[Math.floor(Math.random() * currentJobs.length)];
-                    resultDiv.textContent = `🎯 運命のジョブ： 【 ${finalJob} 】`;
+                    resultDiv.innerHTML = renderJobBadge(finalJob, true);
                     btn.disabled = false;
                 }
             }, 80);
