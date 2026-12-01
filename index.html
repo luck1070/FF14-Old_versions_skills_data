@@ -18,7 +18,7 @@
                 <h3>パッチ 7.5（現行）</h3>
             </a>
 
-            <div class="version-card" style="opacity: 0.6; cursor: default;">
+            <div class="version-card disabled">
                 <h3>coming soon....</h3>
             </div>
             <!--
@@ -116,11 +116,22 @@
 
         // アイコン付きのHTMLを生成するヘルパー関数
         function renderJobBadge(jobObj, isFinal = false) {
-            const imgHtml = `<img src="${iconBasePath}/${jobObj.id}.png" alt="" style="width: 28px; height: 28px; object-fit: contain;" onerror="this.onerror=null; this.style.display='none';">`;
+            const imgHtml = `<img src="${iconBasePath}/${jobObj.id}.png" alt="" class="gacha-job-icon" onerror="this.onerror=null; this.style.display='none';">`;
             if (isFinal) {
-                return `<span>🎯 運命のジョブ：</span>${imgHtml}<strong>【 ${jobObj.name} 】</strong>`;
+                return `
+                    <div class="gacha-label">🎯 運命のジョブ</div>
+                    <div class="gacha-job-box">
+                        ${imgHtml}
+                        <span class="gacha-job-name">【 ${jobObj.name} 】</span>
+                    </div>
+                `;
             }
-            return `${imgHtml}<span>${jobObj.name}</span>`;
+            return `
+                <div class="gacha-job-box">
+                    ${imgHtml}
+                    <span class="gacha-job-name">${jobObj.name}</span>
+                </div>
+            `;
         }
 
         function drawRandomJob() {
