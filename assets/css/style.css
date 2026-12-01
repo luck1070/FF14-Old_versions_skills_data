@@ -21,6 +21,27 @@ body {
         padding: 10px; /* スマホでは両サイドの余白を狭くして広く使う */
     }
 
+    /* バージョン選択カードをスマホでは縦並びにする */
+    .version-select-grid {
+        flex-direction: column;
+    }
+
+    /* ジョブ一覧をスマホでは2列グリッドに揃える */
+    .job-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+
+    .job-card {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px 8px;
+        font-size: 13px;
+        text-align: center;
+    }
+
     /* 並び替えコントロールをスマホでは縦並びにする */
     .skill-controls {
         flex-direction: column;
@@ -31,9 +52,9 @@ body {
         width: 100%; /* セレクトボックスをいっぱいに広げて押しやすくする */
     }
 
-    /* スマホではスキルカードの最小幅を少し小さくして、横に2〜3個並びやすくする */
+    /* スマホではスキルカードの最小幅を確保して見やすい2列に近づける */
     .grid {
-        grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+        grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
         gap: 8px;
     }
 
@@ -86,6 +107,34 @@ a:hover {
     text-decoration: none;
 }
 
+/* バージョン選択 */
+.version-select-grid {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.version-card {
+    flex: 1;
+    padding: 20px;
+    background-color: #222;
+    border: 1px solid #444;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.version-card h3 {
+    margin: 0;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.version-card.disabled {
+    opacity: 0.6;
+    color: #888;
+    cursor: default;
+}
+
 /* ジョブ一覧 */
 .job-grid {
     display: flex;
@@ -95,7 +144,9 @@ a:hover {
 }
 
 .job-card {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
     padding: 8px 16px;
     background-color: #222;
     border: 1px solid #444;
@@ -449,6 +500,7 @@ rt {
     align-items: center;
     justify-content: center;
     gap: 8px;
+    flex-wrap: wrap;
 }
 
 .gacha-job-icon {
@@ -461,7 +513,7 @@ rt {
 .gacha-job-name {
     font-size: 18px;
     font-weight: bold;
-    white-space: nowrap; /* ジョブ名の途中での不自然な改行を禁止 */
+    white-space: nowrap; /* PC・標準幅ではジョブ名の途中改行を防ぐ */
 }
 
 @media (max-width: 480px) {
@@ -471,6 +523,8 @@ rt {
 
     .gacha-job-name {
         font-size: 15px;
+        white-space: normal; /* 極小画面で横はみ出しする場合は自然な折り返しを許可 */
+        text-align: center;
     }
 }
 
