@@ -420,13 +420,58 @@ rt {
     cursor: not-allowed;
 }
 
-/* 結果表示エリア */
+/* 結果表示エリア（スマホ・PC両対応） */
 .minigame-result {
-    margin-top: 14px;
-    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 16px;
+    padding: 12px;
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 6px;
+    font-size: 16px;
     font-weight: bold;
     color: #4da6ff;
-    min-height: 27px;
+    min-height: 76px; /* 回転中〜結果表示まで高さを固定してガタつき防止 */
+}
+
+.gacha-label {
+    font-size: 13px;
+    color: #aaa;
+    font-weight: bold;
+}
+
+.gacha-job-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.gacha-job-icon {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.gacha-job-name {
+    font-size: 18px;
+    font-weight: bold;
+    white-space: nowrap; /* ジョブ名の途中での不自然な改行を禁止 */
+}
+
+@media (max-width: 480px) {
+    .minigame-section {
+        padding: 16px 12px; /* スマホ時は内側の余白を少し詰めて横幅を確保 */
+    }
+
+    .gacha-job-name {
+        font-size: 15px;
+    }
 }
 
 /* 木人連打ゲームのレイアウト調整 */
