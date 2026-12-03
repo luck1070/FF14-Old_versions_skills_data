@@ -1,0 +1,40 @@
+name: Update Minions JSON
+
+on:
+  schedule:
+    # 毎日 21:00 UTC（日本時間 翌日 06:00）に実行
+    - cron: "0 21 * * *"
+  # GitHub の Actions タブから手動実行したいとき用
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-minions:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Generate data/minions.json
+        run: |
+          mkdir -p data
+          node fetch_minions.mjs > data/minions.json
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/minions.json
+          if git diff --staged --quiet; then
+            echo "No changes to minions.json"
+          else
+            git commit -m "chore: update data/minions.json"
+            git push
+          fi
