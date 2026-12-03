@@ -1,9 +1,15 @@
-// ブラウザの開発者ツール(Console)や Node.js (v18+) で実行して全件分の minions.json を生成するスクリプト
-// 使い方(Node.js): node fetch_minions.mjs > minions.json
+// Node.js (v18+) で実行して data/minions.json を生成・マージ更新するスクリプト
+// 使い方(Node.js): node fetch_minions.mjs
 
-import { readFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { dirname } from "node:path";
+
+const OUTPUT_PATH = "data/minions.json";
 
 const res = await fetch("https://ffxivcollect.com/api/minions?limit=1000");
+if (!res.ok) {
+  throw new Error(`Failed to fetch minions: ${res.status} ${res.statusText}`);
+}
 const data = await res.json();
 const items = Array.isArray(data) ? data : (data.results || []);
 
@@ -39,7 +45,7 @@ function formatSourceDetail(sources = [], tradeable = false, patch = "") {
   return detail;
 }
 
-async function loadExistingMinions(filePath = "data/minions.json") {
+async function loadExistingMinions(filePath = OUTPUT_PATH) {
   try {
     const raw = await readFile(filePath, "utf8");
     if (!raw || !raw.trim()) return [];
@@ -66,7 +72,7 @@ function mergeRecord(existing, fetched) {
   };
 }
 
-const existingList = await loadExistingMinions("data/minions.json");
+const existingList = await loadExistingMinions(OUTPUT_PATH);
 const existingMap = new Map(existingList.map(item => [item.id, item]));
 
 const fetchedList = items.map(m => ({
@@ -87,4 +93,6 @@ for (const existing of existingList) {
   }
 }
 
-console.log(JSON.stringify(mergedList, null, 2));
+await mkdir(dirname(OUTPUT_PATH), { recursive: true });
+await writeFile(OUTPUT_PATH, `${JSON.stringify(mergedList, null, 2)}\n`, "utf8");
+console.log(`Updated ${OUTPUT_PATH} (${mergedList.length} minions)`);
