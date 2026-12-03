@@ -321,6 +321,10 @@
           ? `<span class="market-badge tradeable">マケボ可</span>`
           : `<span class="market-badge untradeable">マケボ不可</span>`;
 
+        const iconHtml = item.icon
+          ? `<img class="minion-icon" src="${escapeHtml(item.icon)}" alt="${escapeHtml(item.name)}" loading="lazy" onerror="this.style.display='none'">`
+          : "";
+
         card.innerHTML = `
           <div>
             <div class="minion-card-top">
@@ -330,7 +334,10 @@
               </div>
               <span class="minion-source-type">${escapeHtml(item.sourceType || "その他")}</span>
             </div>
-            <div class="minion-name" style="margin-top: 8px;">${escapeHtml(item.name)}</div>
+            <div class="minion-title-row">
+              ${iconHtml}
+              <div class="minion-name">${escapeHtml(item.name)}</div>
+            </div>
           </div>
           <div class="minion-source-detail">${escapeHtml(item.sourceDetail || "入手条件未設定")}</div>
         `;
