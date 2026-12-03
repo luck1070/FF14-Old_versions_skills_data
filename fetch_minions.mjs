@@ -42,6 +42,7 @@ function formatSourceDetail(sources = [], tradeable = false, patch = "") {
 async function loadExistingMinions(filePath = "data/minions.json") {
   try {
     const raw = await readFile(filePath, "utf8");
+    if (!raw || !raw.trim()) return [];
     const parsed = JSON.parse(raw);
     return Array.isArray(parsed) ? parsed : [];
   } catch (err) {
