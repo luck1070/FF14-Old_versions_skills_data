@@ -21,6 +21,23 @@ function makeSlug(nameEn, id) {
   return slug || `minion-${id}`;
 }
 
+function normalizeIconUrl(m) {
+  const rawUrl = m.icon || m.image || "";
+  if (!rawUrl || typeof rawUrl !== "string") return "";
+  const trimmed = rawUrl.trim();
+  if (!trimmed) return "";
+  if (trimmed.startsWith("http://") || trimmed.startsWith("https://")) {
+    return trimmed;
+  }
+  if (trimmed.startsWith("//")) {
+    return `https:${trimmed}`;
+  }
+  if (trimmed.startsWith("/")) {
+    return `https://ffxivcollect.com${trimmed}`;
+  }
+  return trimmed;
+}
+
 function mapSourceType(sources = []) {
   if (!sources.length) return "その他";
   const t = String(sources[0].type || "").toLowerCase();
@@ -65,6 +82,7 @@ function mergeRecord(existing, fetched) {
     id: existing.id || fetched.id,
     // 既存側に値があれば優先し、空ならAPI側の値を入れる
     name: existing.name || fetched.name,
+    icon: existing.icon || fetched.icon || "",
     sourceType: existing.sourceType || existing.category || fetched.sourceType,
     sourceDetail: existing.sourceDetail || existing.source || fetched.sourceDetail,
     // tradeable は真偽値なので既存で明示されている場合は維持し、未定義ならAPI側の値を使う
@@ -78,6 +96,7 @@ const existingMap = new Map(existingList.map(item => [item.id, item]));
 const fetchedList = items.map(m => ({
   id: makeSlug(m.name_en, m.id),
   name: m.name_ja || m.name_en || "",
+  icon: normalizeIconUrl(m),
   sourceType: mapSourceType(m.sources),
   sourceDetail: formatSourceDetail(m.sources, Boolean(m.tradeable), m.patch),
   tradeable: Boolean(m.tradeable)
