@@ -4,4094 +4,4679 @@
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Heavensturn (2027) / Patch 7.58",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004963_hr1.tex"
   },
   {
     "id": "minion-592",
     "name": "",
     "sourceType": "Gold Saucer",
     "sourceDetail": "[Gold Saucer] 260 MGC / Patch 7.57",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004993_hr1.tex"
   },
   {
     "id": "minion-574",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Online Store / Patch 7.57",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004975_hr1.tex"
   },
   {
     "id": "minion-590",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Evercold  Pre-order / Patch 7.57",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004991_hr1.tex"
   },
   {
     "id": "minion-581",
     "name": "",
     "sourceType": "PvP",
     "sourceDetail": "[PvP] PvP Series 12 - Level 15 / Patch 7.56",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004982_hr1.tex"
   },
   {
     "id": "minion-588",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Kornago Merchant - Bentbranch Meadows (Requires Achievement \"Crucible Reforged II\") / Patch 7.56",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004989_hr1.tex"
   },
   {
     "id": "minion-586",
     "name": "",
     "sourceType": "Occult Crescent",
     "sourceDetail": "[Occult Crescent] North Horn - Pot/Bunny Coffer / Patch 7.55（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004987_hr1.tex"
   },
   {
     "id": "minion-559",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] Clotted Crime / Patch 7.55",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004962_hr1.tex"
   },
   {
     "id": "minion-587",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] The Rising (2026) / Patch 7.55",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004988_hr1.tex"
   },
   {
     "id": "minion-593",
     "name": "",
     "sourceType": "Occult Crescent",
     "sourceDetail": "[Occult Crescent] Expedition Antiquarian - North Horn - 500 Enlightenment Silver Obols / Patch 7.55（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004994_hr1.tex"
   },
   {
     "id": "minion-585",
     "name": "",
     "sourceType": "Occult Crescent",
     "sourceDetail": "[Occult Crescent] Expedition Antiquarian - North Horn - 10 Arcane Amulets / Patch 7.55",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004986_hr1.tex"
   },
   {
     "id": "minion-573",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Online Store / Patch 7.51",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004974_hr1.tex"
   },
   {
     "id": "minion-583",
     "name": "",
     "sourceType": "Cosmic Exploration",
     "sourceDetail": "[Cosmic Exploration] Cosmic Fortune - Auxesia / Patch 7.51（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004984_hr1.tex"
   },
   {
     "id": "minion-591",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] The Songs of Distant Trees / Patch 7.51",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004992_hr1.tex"
   },
   {
     "id": "minion-589",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] Windurst: The Third Walk / Patch 7.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004990_hr1.tex"
   },
   {
     "id": "minion-580",
     "name": "",
     "sourceType": "PvP",
     "sourceDetail": "[PvP] PvP Series 11 - Level 15 / Patch 7.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004981_hr1.tex"
   },
   {
     "id": "minion-582",
     "name": "",
     "sourceType": "Gathering",
     "sourceDetail": "[Gathering] Gathered by Fisher / Patch 7.5（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004983_hr1.tex"
   },
   {
     "id": "minion-579",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] The Make It Rain Campaign (2026) / Patch 7.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004979_hr1.tex"
   },
   {
     "id": "minion-584",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Clyteum / Patch 7.5（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004985_hr1.tex"
   },
   {
     "id": "minion-594",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with Trail to the Heavens Original Soundtrack / Patch 7.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004995_hr1.tex"
   },
   {
     "id": "minion-595",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with The Art of Succession -Relics of Eternity- Artbook / Patch 7.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004940_hr1.tex"
   },
   {
     "id": "minion-575",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Online Store / Patch 7.45",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004976_hr1.tex"
   },
   {
     "id": "minion-568",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[V&C Dungeon] *The Merchant's Tale* / Patch 7.45（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004969_hr1.tex"
   },
   {
     "id": "minion-578",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[V&C Dungeon] Trisassant - Old Sharlayan - 12 Pieces of Corvosi Brass / Patch 7.45（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004980_hr1.tex"
   },
   {
     "id": "minion-567",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[V&C Dungeon] *The Merchant's Tale* / Patch 7.45（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004968_hr1.tex"
   },
   {
     "id": "minion-569",
     "name": "",
     "sourceType": "Cosmic Exploration",
     "sourceDetail": "[Cosmic Exploration] Cosmic Fortune - Oizys / Patch 7.41（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004970_hr1.tex"
   },
   {
     "id": "minion-570",
     "name": "",
     "sourceType": "PvP",
     "sourceDetail": "[PvP] PvP Series 10 - Level 15 / Patch 7.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004971_hr1.tex"
   },
   {
     "id": "minion-577",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Mistwake / Patch 7.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004978_hr1.tex"
   },
   {
     "id": "minion-572",
     "name": "",
     "sourceType": "Occult Crescent",
     "sourceDetail": "[Occult Crescent] 1,600 Enlightenment Gold Pieces / Patch 7.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004973_hr1.tex"
   },
   {
     "id": "minion-571",
     "name": "",
     "sourceType": "Occult Crescent",
     "sourceDetail": "[Occult Crescent] 1,000 Enlightenment Silver Pieces / Patch 7.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004972_hr1.tex"
   },
   {
     "id": "minion-529",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Heavensturn (2026) / Patch 7.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004929_hr1.tex"
   },
   {
     "id": "minion-576",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] AAC Heavyweight M4 / [Raid] AAC Heavyweight M4 (Savage) / Patch 7.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004977_hr1.tex"
   },
   {
     "id": "minion-552",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Trial] Smithy - Tuliyollal - 3 Guardian Scales / Patch 7.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004955_hr1.tex"
   },
   {
     "id": "minion-551",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Trial] Smithy - Tuliyollal - 3 Guardian Scales / Patch 7.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004954_hr1.tex"
   },
   {
     "id": "minion-562",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Deep Dungeon] Pilgrim's Traverse - Gold Sack / Patch 7.35（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004965_hr1.tex"
   },
   {
     "id": "minion-554",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Rarkorgor - Shelter (Urqopacha) - 8 Yok Huy Wards (Rank 5) / Patch 7.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004957_hr1.tex"
   },
   {
     "id": "minion-566",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Deep Dungeon] 25 Phials of Luminous Oil / Patch 7.35（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004967_hr1.tex"
   },
   {
     "id": "minion-553",
     "name": "",
     "sourceType": "Cosmic Exploration",
     "sourceDetail": "[Cosmic Exploration] Cosmic Fortune - Phaenna / Patch 7.31（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004956_hr1.tex"
   },
   {
     "id": "minion-556",
     "name": "",
     "sourceType": "PvP",
     "sourceDetail": "[PvP] PvP Series 9 - Level 15 / Patch 7.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004959_hr1.tex"
   },
   {
     "id": "minion-555",
     "name": "",
     "sourceType": "PvP",
     "sourceDetail": "[PvP] PvP Series 9 - Level 16 / Patch 7.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004958_hr1.tex"
   },
   {
     "id": "minion-546",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] The Rising (2025) / [Premium] Online Store / Patch 7.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004945_hr1.tex"
   },
   {
     "id": "minion-561",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Meso Terminal / Patch 7.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004964_hr1.tex"
   },
   {
     "id": "minion-563",
     "name": "",
     "sourceType": "Gathering",
     "sourceDetail": "[Gathering] Gathered by Fisher / Patch 7.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004966_hr1.tex"
   },
   {
     "id": "minion-543",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Online Store (China Only) / Patch 7.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004942_hr1.tex"
   },
   {
     "id": "minion-557",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] San d'Oria: The Second Walk / Patch 7.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004960_hr1.tex"
   },
   {
     "id": "minion-565",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Treasure Hunt] Vault Oneiron / Patch 7.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004947_hr1.tex"
   },
   {
     "id": "minion-564",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Treasure Hunt] Vault Oneiron / Patch 7.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004946_hr1.tex"
   },
   {
     "id": "minion-558",
     "name": "",
     "sourceType": "Wondrous Tails",
     "sourceDetail": "[Wondrous Tails] 400 Faux Leaves / Patch 7.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004961_hr1.tex"
   },
   {
     "id": "minion-550",
     "name": "",
     "sourceType": "Occult Crescent",
     "sourceDetail": "[Occult Crescent] 600 Enlightenment Silver Pieces / Patch 7.25（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004941_hr1.tex"
   },
   {
     "id": "minion-548",
     "name": "",
     "sourceType": "Occult Crescent",
     "sourceDetail": "[Occult Crescent] South Horn - Pot/Bunny Coffer / Patch 7.25（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004952_hr1.tex"
   },
   {
     "id": "minion-542",
     "name": "",
     "sourceType": "Occult Crescent",
     "sourceDetail": "[Occult Crescent] 6 Chunks of Sanguinite / Patch 7.25（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004951_hr1.tex"
   },
   {
     "id": "minion-541",
     "name": "",
     "sourceType": "Occult Crescent",
     "sourceDetail": "[Occult Crescent] 6 Chunks of Sanguinite / Patch 7.25（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004950_hr1.tex"
   },
   {
     "id": "minion-540",
     "name": "",
     "sourceType": "Occult Crescent",
     "sourceDetail": "[Occult Crescent] 6 Chunks of Sanguinite / Patch 7.25（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004949_hr1.tex"
   },
   {
     "id": "minion-545",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Veerul Ja - Gok Golma (Yak T'el) - 8 Mamool Ja Nanook (Rank 6) / Patch 7.25",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004944_hr1.tex"
   },
   {
     "id": "minion-547",
     "name": "",
     "sourceType": "Cosmic Exploration",
     "sourceDetail": "[Cosmic Exploration] Cosmic Fortune - Sinus Ardonum / Patch 7.21（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004948_hr1.tex"
   },
   {
     "id": "minion-536",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] When Death Comes to Dinner / Patch 7.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004936_hr1.tex"
   },
   {
     "id": "minion-544",
     "name": "",
     "sourceType": "PvP",
     "sourceDetail": "[PvP] PvP Series 8 - Level 15 / Patch 7.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004943_hr1.tex"
   },
   {
     "id": "minion-549",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Underkeep / Patch 7.2（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004953_hr1.tex"
   },
   {
     "id": "minion-492",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Heavensturn (2025) / [Premium] Online Store / Patch 7.15",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004892_hr1.tex"
   },
   {
     "id": "minion-537",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Chaotic Raid] The Cloud of Darkness (Chaotic) / Patch 7.15（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004937_hr1.tex"
   },
   {
     "id": "minion-539",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Treasure Hunt] Cenote Ja Ja Gural / [Treasure Hunt] Vault Oneiron / Patch 7.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004939_hr1.tex"
   },
   {
     "id": "minion-535",
     "name": "",
     "sourceType": "Wondrous Tails",
     "sourceDetail": "[Wondrous Tails] 400 Faux Leaves / Patch 7.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004935_hr1.tex"
   },
   {
     "id": "minion-534",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Pavli - Dock Poga (Kozama'uka) - 8 Pelu Pelplumes (Rank 4) / Patch 7.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004934_hr1.tex"
   },
   {
     "id": "minion-527",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with The Art of Succession -Relics of Heritage- Artbook / Patch 7.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004927_hr1.tex"
   },
   {
     "id": "minion-538",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] A Present from the Present / Patch 7.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004938_hr1.tex"
   },
   {
     "id": "minion-530",
     "name": "",
     "sourceType": "PvP",
     "sourceDetail": "[PvP] PvP Series 7 - Level 15 / Patch 7.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004930_hr1.tex"
   },
   {
     "id": "minion-531",
     "name": "",
     "sourceType": "Voyages",
     "sourceDetail": "[Voyages] Subaquatic Voyages - South Indigo Deep (C/K) / [Deep Dungeon] Pilgrim's Traverse - Silver Sack / Patch 7.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004931_hr1.tex"
   },
   {
     "id": "minion-533",
     "name": "",
     "sourceType": "Voyages",
     "sourceDetail": "[Voyages] Subaquatic Voyages - South Indigo Deep (F/I/Q) / [Deep Dungeon] Pilgrim's Traverse - Silver Sack / Patch 7.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004933_hr1.tex"
   },
   {
     "id": "minion-532",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Yuweyawata Field Station / Patch 7.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004932_hr1.tex"
   },
   {
     "id": "minion-528",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] Jeuno: The First Walk / Patch 7.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004928_hr1.tex"
   },
   {
     "id": "minion-525",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] The Rising (2024) / [Premium] Online Store / Patch 7.05",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004925_hr1.tex"
   },
   {
     "id": "minion-510",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Treasure Hunt] Cenote Ja Ja Gural / [Treasure Hunt] Vault Oneiron / Patch 7.05（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004910_hr1.tex"
   },
   {
     "id": "minion-524",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] AAC Light-heavyweight M4 / [Raid] AAC Light-heavyweight M4 (Savage) / Patch 7.01",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004924_hr1.tex"
   },
   {
     "id": "minion-505",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Dawntrail Collector's Edition / Patch 7.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004905_hr1.tex"
   },
   {
     "id": "minion-516",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] Tasteful Memories / Patch 7.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004916_hr1.tex"
   },
   {
     "id": "minion-522",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Alexandria / Patch 7.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004922_hr1.tex"
   },
   {
     "id": "minion-508",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Vanguard / Patch 7.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004908_hr1.tex"
   },
   {
     "id": "minion-526",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with Dawntrail Original Soundtrack / Patch 7.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004926_hr1.tex"
   },
   {
     "id": "minion-520",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Highland Exploration XXXI / Patch 7.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004920_hr1.tex"
   },
   {
     "id": "minion-513",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Waterside Exploration XXXI / Patch 7.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004913_hr1.tex"
   },
   {
     "id": "minion-507",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Ihuykatumu / Patch 7.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004907_hr1.tex"
   },
   {
     "id": "minion-518",
     "name": "",
     "sourceType": "Hunts",
     "sourceDetail": "[Hunts] Ryubool Ja - Tuliyollal - 800 Sacks of Nuts / Patch 7.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004918_hr1.tex"
   },
   {
     "id": "minion-514",
     "name": "",
     "sourceType": "PvP",
     "sourceDetail": "[PvP] PvP Series 6 - Level 15 / Patch 7.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004914_hr1.tex"
   },
   {
     "id": "minion-512",
     "name": "",
     "sourceType": "FATE",
     "sourceDetail": "[FATE] Rral Wuruq - Yak T'el - 700 Bicolor Gemstones (Rank 4) / Patch 7.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004912_hr1.tex"
   },
   {
     "id": "minion-511",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Woodland Exploration XXXI / Patch 7.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004911_hr1.tex"
   },
   {
     "id": "minion-509",
     "name": "",
     "sourceType": "FATE",
     "sourceDetail": "[FATE] Tepli - Urqopacha - 700 Bicolor Gemstones (Rank 4) / Patch 7.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004909_hr1.tex"
   },
   {
     "id": "minion-523",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Origenics / Patch 7.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004923_hr1.tex"
   },
   {
     "id": "minion-521",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Strayborough Deadwalk / Patch 7.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004921_hr1.tex"
   },
   {
     "id": "minion-519",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Skydeep Cenote / Patch 7.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004919_hr1.tex"
   },
   {
     "id": "minion-517",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Tender Valley / Patch 7.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004917_hr1.tex"
   },
   {
     "id": "minion-515",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Worqor Zormor / Patch 7.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004915_hr1.tex"
   },
   {
     "id": "minion-498",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Final Fantasy XVI Collaboration / Patch 6.58",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004898_hr1.tex"
   },
   {
     "id": "minion-504",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Dawntrail Pre-order / Patch 6.58",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004904_hr1.tex"
   },
   {
     "id": "minion-500",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] 350 MGF (Fall Guys Collaboration) / Patch 6.51",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004900_hr1.tex"
   },
   {
     "id": "minion-499",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] 350 MGF (Fall Guys Collaboration) / Patch 6.51",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004899_hr1.tex"
   },
   {
     "id": "minion-491",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[V&C Dungeon] Aloalo Island / Patch 6.51（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004891_hr1.tex"
   },
   {
     "id": "minion-506",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[V&C Dungeon] Aloalo Island / Patch 6.51（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004906_hr1.tex"
   },
   {
     "id": "minion-495",
     "name": "",
     "sourceType": "Wondrous Tails",
     "sourceDetail": "[Wondrous Tails] 400 Faux Leaves / Patch 6.5（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004895_hr1.tex"
   },
   {
     "id": "minion-496",
     "name": "",
     "sourceType": "Island Sanctuary",
     "sourceDetail": "[Island Sanctuary] 4,000 Seafarer's Cowries / Patch 6.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004896_hr1.tex"
   },
   {
     "id": "minion-502",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with The Art of Resurrection -Beyond the Veil- Artbook / Patch 6.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004902_hr1.tex"
   },
   {
     "id": "minion-501",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with Growing Light Original Soundtrack / Patch 6.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004901_hr1.tex"
   },
   {
     "id": "minion-503",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with Encyclopaedia Eorzea III / Patch 6.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004903_hr1.tex"
   },
   {
     "id": "minion-497",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Lunar Subterrane / Patch 6.5（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004897_hr1.tex"
   },
   {
     "id": "minion-493",
     "name": "",
     "sourceType": "PvP",
     "sourceDetail": "[PvP] PvP Series 5 - Level 15 / [PvP] 1,000 Trophy Crystals / Patch 6.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004893_hr1.tex"
   },
   {
     "id": "minion-494",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] Thaleia / Patch 6.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004894_hr1.tex"
   },
   {
     "id": "minion-461",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Heavensturn (2024) / [Premium] Online Store / Patch 6.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004861_hr1.tex"
   },
   {
     "id": "minion-454",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] Not from Around Here / Patch 6.45",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004854_hr1.tex"
   },
   {
     "id": "minion-490",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[V&C Dungeon] Mount Rokkon / Patch 6.45（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004890_hr1.tex"
   },
   {
     "id": "minion-486",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[V&C Dungeon] Mount Rokkon / Patch 6.45（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004886_hr1.tex"
   },
   {
     "id": "minion-480",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[V&C Dungeon] Mount Rokkon / Patch 6.45（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004880_hr1.tex"
   },
   {
     "id": "minion-489",
     "name": "",
     "sourceType": "Voyages",
     "sourceDetail": "[Voyages] Subaquatic Voyages - The Lilac Sea (G/M) / [Deep Dungeon] Pilgrim's Traverse - Silver Sack / Patch 6.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004889_hr1.tex"
   },
   {
     "id": "minion-487",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] Anabaseios: The Twelfth Circle / [Raid] Anabaseios: The Twelfth Circle (Savage) / Patch 6.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004887_hr1.tex"
   },
   {
     "id": "minion-488",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Weaver - Storm's Crown (Extreme) / [Cosmic Exploration] Bronze/Silver Ancient Record - Auxesia / Patch 6.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004888_hr1.tex"
   },
   {
     "id": "minion-482",
     "name": "",
     "sourceType": "PvP",
     "sourceDetail": "[PvP] PvP Series 4 - Level 15 / [PvP] 1,000 Trophy Crystals / Patch 6.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004882_hr1.tex"
   },
   {
     "id": "minion-478",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Aetherfont / Patch 6.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004878_hr1.tex"
   },
   {
     "id": "minion-479",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Near, Far, Wherever Fish Are II / Patch 6.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004879_hr1.tex"
   },
   {
     "id": "minion-481",
     "name": "",
     "sourceType": "Island Sanctuary",
     "sourceDetail": "[Island Sanctuary] 4,000 Seafarer's Cowries / Patch 6.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004881_hr1.tex"
   },
   {
     "id": "minion-483",
     "name": "",
     "sourceType": "Wondrous Tails",
     "sourceDetail": "[Wondrous Tails] 400 Faux Leaves / [Deep Dungeon] Pilgrim's Traverse - Silver Sack / Patch 6.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004883_hr1.tex"
   },
   {
     "id": "minion-485",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Treasure Hunt] The Shifting Gymnasion Agonon / Patch 6.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004885_hr1.tex"
   },
   {
     "id": "minion-484",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Treasure Hunt] The Excitatron 6000 / [Deep Dungeon] Pilgrim's Traverse - Silver Sack / Patch 6.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004884_hr1.tex"
   },
   {
     "id": "minion-472",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Coiningway - Hoper's Hold (Mare Lamentorum) - 8 Loporrit Carats (Rank 5) / Patch 6.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004872_hr1.tex"
   },
   {
     "id": "minion-473",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Deep Dungeon] Eureka Orthos - Silver/Gold Sack / Patch 6.35（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004873_hr1.tex"
   },
   {
     "id": "minion-470",
     "name": "",
     "sourceType": "Gold Saucer",
     "sourceDetail": "[Gold Saucer] 30,000 MGP / Patch 6.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004870_hr1.tex"
   },
   {
     "id": "minion-475",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Armorer - Subaquatic Voyages: Sirensong Sea (Q), Lilac Sea (F) / [Deep Dungeon] Pilgrim's Traverse - Silver Sack / [Cosmic Exploration] Bronze/Silver Ancient Record - Auxesia / Patch 6.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004875_hr1.tex"
   },
   {
     "id": "minion-465",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Treasure Hunt] The Shifting Gymnasion Agonon / Patch 6.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004865_hr1.tex"
   },
   {
     "id": "minion-477",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Treasure Hunt] The Shifting Gymnasion Agonon / Patch 6.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004877_hr1.tex"
   },
   {
     "id": "minion-476",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] The Make It Rain Campaign (2023) / [Premium] Online Store / Patch 6.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004876_hr1.tex"
   },
   {
     "id": "minion-471",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Lapis Manalis / Patch 6.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004871_hr1.tex"
   },
   {
     "id": "minion-469",
     "name": "",
     "sourceType": "Voyages",
     "sourceDetail": "[Voyages] Subaquatic Voyages - Sirensong Sea (S), The Lilac Sea (G/O) / [Deep Dungeon] Pilgrim's Traverse - Silver Sack / Patch 6.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004869_hr1.tex"
   },
   {
     "id": "minion-467",
     "name": "",
     "sourceType": "Wondrous Tails",
     "sourceDetail": "[Wondrous Tails] 400 Faux Leaves / [Deep Dungeon] Pilgrim's Traverse - Silver Sack / Patch 6.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004867_hr1.tex"
   },
   {
     "id": "minion-474",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] Euphrosyne / Patch 6.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004874_hr1.tex"
   },
   {
     "id": "minion-468",
     "name": "",
     "sourceType": "Island Sanctuary",
     "sourceDetail": "[Island Sanctuary] 4,000 Seafarer's Cowries / Patch 6.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004868_hr1.tex"
   },
   {
     "id": "minion-464",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[V&C Dungeon] The Sil'dihn Subterrane / Patch 6.25（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004864_hr1.tex"
   },
   {
     "id": "minion-463",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[V&C Dungeon] The Sil'dihn Subterrane / Patch 6.25（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004863_hr1.tex"
   },
   {
     "id": "minion-457",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] N-0598 - A-4 Research (Ultima Thule) - 8 Omicron Omnitokens (Rank 5) / Patch 6.25",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004857_hr1.tex"
   },
   {
     "id": "minion-459",
     "name": "",
     "sourceType": "PvP",
     "sourceDetail": "[PvP] PvP Series 2 - Level 15 / [PvP] 1,000 Trophy Crystals / Patch 6.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004859_hr1.tex"
   },
   {
     "id": "minion-458",
     "name": "",
     "sourceType": "PvP",
     "sourceDetail": "[PvP] PvP Series 2 - Level 16 / [PvP] 1,000 Trophy Crystals / Patch 6.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004858_hr1.tex"
   },
   {
     "id": "minion-456",
     "name": "",
     "sourceType": "Island Sanctuary",
     "sourceDetail": "[Island Sanctuary] 4,000 Seafarer's Cowries / Patch 6.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004856_hr1.tex"
   },
   {
     "id": "minion-466",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] Abyssos: The Eighth Circle / [Raid] Abyssos: The Eighth Circle (Savage) / Patch 6.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004866_hr1.tex"
   },
   {
     "id": "minion-455",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] The Rising (2022) / [Premium] Online Store / Patch 6.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004855_hr1.tex"
   },
   {
     "id": "minion-460",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Fell Court of Troia / Patch 6.2（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004860_hr1.tex"
   },
   {
     "id": "minion-462",
     "name": "",
     "sourceType": "Wondrous Tails",
     "sourceDetail": "[Wondrous Tails] 400 Faux Leaves / [Deep Dungeon] Pilgrim's Traverse - Silver Sack / Patch 6.2（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004862_hr1.tex"
   },
   {
     "id": "minion-444",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Ghanta - Svarna (Thavnair) - 8 Arkasodara Pana (Rank 4) / Patch 6.15",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004844_hr1.tex"
   },
   {
     "id": "minion-452",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with The Art of Resurrection -Among The Stars- Artbook / Patch 6.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004852_hr1.tex"
   },
   {
     "id": "minion-449",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Field Exploration XXVIII / Patch 6.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004849_hr1.tex"
   },
   {
     "id": "minion-447",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Alzadaal's Legacy / Patch 6.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004847_hr1.tex"
   },
   {
     "id": "minion-446",
     "name": "",
     "sourceType": "PvP",
     "sourceDetail": "[PvP] 1,000 Trophy Crystals / Patch 6.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004846_hr1.tex"
   },
   {
     "id": "minion-453",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Waterside Exploration XXVIII / Patch 6.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004853_hr1.tex"
   },
   {
     "id": "minion-448",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Woodland Exploration XXVIII / [Deep Dungeon] Pilgrim's Traverse - Silver Sack / Patch 6.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004848_hr1.tex"
   },
   {
     "id": "minion-445",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Highland Exploration XXVIII / Patch 6.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004845_hr1.tex"
   },
   {
     "id": "minion-451",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] Aglaia / Patch 6.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004851_hr1.tex"
   },
   {
     "id": "minion-450",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Hatching-tide (2022) / [Premium] Online Store / Patch 6.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004850_hr1.tex"
   },
   {
     "id": "minion-443",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Treasure Hunt] The Excitatron 6000 / [Treasure Hunt] The Shifting Gymnasion Agonon / [Treasure Hunt] Timeworn Kumbhiraskin/Ophiotauroskin Map / Patch 6.05（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004843_hr1.tex"
   },
   {
     "id": "minion-440",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] Asphodelos: The Fourth Circle / [Raid] Asphodelos: The Fourth Circle (Savage) / Patch 6.01",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004840_hr1.tex"
   },
   {
     "id": "minion-400",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Endwalker Collector's Edition / Patch 6.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004800_hr1.tex"
   },
   {
     "id": "minion-436",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Weaver / [Cosmic Exploration] Bronze Ancient Record - Oizys or Auxesia / Patch 6.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004836_hr1.tex"
   },
   {
     "id": "minion-437",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] The Meeting of Minds / Patch 6.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004837_hr1.tex"
   },
   {
     "id": "minion-425",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Stigma Dreamscape / [Deep Dungeon] Eureka Orthos - Bronze/Silver Sack / [Occult Crescent] South Horn - Silver Coffer / Patch 6.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004825_hr1.tex"
   },
   {
     "id": "minion-427",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Dead Ends / Patch 6.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004827_hr1.tex"
   },
   {
     "id": "minion-430",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with Endwalker Original Soundtrack / Patch 6.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004830_hr1.tex"
   },
   {
     "id": "minion-441",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] Endwalker / Patch 6.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004841_hr1.tex"
   },
   {
     "id": "minion-429",
     "name": "",
     "sourceType": "Wondrous Tails",
     "sourceDetail": "[Wondrous Tails] 1 Khloe's Silver Certificate of Commendation / Patch 6.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004829_hr1.tex"
   },
   {
     "id": "minion-439",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Highland Exploration XXVI - XXVIII / Patch 6.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004839_hr1.tex"
   },
   {
     "id": "minion-435",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Ktisis Hyperboreia / Patch 6.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004835_hr1.tex"
   },
   {
     "id": "minion-432",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Waterside Exploration XXVI - XXVIII / Patch 6.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004832_hr1.tex"
   },
   {
     "id": "minion-431",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Vanaspati / [Deep Dungeon] Eureka Orthos - Bronze/Silver Sack / [Occult Crescent] South Horn - Bronze/Silver Coffer / Patch 6.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004831_hr1.tex"
   },
   {
     "id": "minion-428",
     "name": "",
     "sourceType": "Hunts",
     "sourceDetail": "[Hunts] J'lakshai (Old Sharlayan) / Wilmetta (Radz-at-Han) - 800 Sacks of Nuts / Patch 6.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004828_hr1.tex"
   },
   {
     "id": "minion-422",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Field Exploration XXVI - XXVIII / Patch 6.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004822_hr1.tex"
   },
   {
     "id": "minion-421",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] The Starlight Celebration (2021) / [Premium] Online Store / Patch 6.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004821_hr1.tex"
   },
   {
     "id": "minion-426",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Tower of Babil / Patch 6.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004826_hr1.tex"
   },
   {
     "id": "minion-424",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Tower of Zot / Patch 6.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004824_hr1.tex"
   },
   {
     "id": "minion-442",
     "name": "",
     "sourceType": "FATE",
     "sourceDetail": "[FATE] Nesvaaz - Radz-at-Han - 5 Daivadipa's Beads (FATE \"Devout Pilgrims vs. Daivadipa\" - Thavnair) / Patch 6.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004842_hr1.tex"
   },
   {
     "id": "minion-438",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Woodland Exploration XXVI - XXVIII / [Deep Dungeon] Pilgrim's Traverse - Gold Sack / Patch 6.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004838_hr1.tex"
   },
   {
     "id": "minion-434",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Aitiascope / Patch 6.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004834_hr1.tex"
   },
   {
     "id": "minion-433",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Smileton / [Deep Dungeon] Eureka Orthos - Bronze/Silver Sack / [Occult Crescent] South Horn - Bronze/Silver Coffer / Patch 6.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004833_hr1.tex"
   },
   {
     "id": "minion-423",
     "name": "",
     "sourceType": "FATE",
     "sourceDetail": "[FATE] N-1499 - Base Omicron (Ultima Thule) - 500 Bicolor Gemstones (Rank 3) / Patch 6.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004823_hr1.tex"
   },
   {
     "id": "minion-420",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] The Starlight Celebration (2021) / [Premium] Online Store / Patch 6.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004820_hr1.tex"
   },
   {
     "id": "minion-418",
     "name": "",
     "sourceType": "Bozja",
     "sourceDetail": "[Bozja] 100 Bozjan Clusters / Patch 5.55",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004818_hr1.tex"
   },
   {
     "id": "minion-419",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] The Tower at Paradigm's Breach / Patch 5.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004819_hr1.tex"
   },
   {
     "id": "minion-415",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] The Tower at Paradigm's Breach / Patch 5.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004815_hr1.tex"
   },
   {
     "id": "minion-403",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Digital Fan Festival (2021) / [Premium] Online Store / Patch 5.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004803_hr1.tex"
   },
   {
     "id": "minion-402",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Digital Fan Festival (2021) / [Premium] Online Store / Patch 5.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004802_hr1.tex"
   },
   {
     "id": "minion-401",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Digital Fan Festival (2021) / [Premium] Online Store / Patch 5.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004801_hr1.tex"
   },
   {
     "id": "minion-399",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Endwalker Pre-order / Patch 5.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004799_hr1.tex"
   },
   {
     "id": "minion-414",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Alchemist / [Deep Dungeon] Pilgrim's Traverse - Gold Sack / [Cosmic Exploration] Bronze Ancient Record - Oizys or Auxesia / Patch 5.5（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004814_hr1.tex"
   },
   {
     "id": "minion-413",
     "name": "",
     "sourceType": "Voyages",
     "sourceDetail": "[Voyages] Subaquatic Voyages - Sea of Jade (T), Sirensong Sea (E), South Indigo Deep (Q) / Patch 5.5（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004813_hr1.tex"
   },
   {
     "id": "minion-411",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Paglth'an / [Deep Dungeon] Eureka Orthos - Bronze/Silver Sack / [Occult Crescent] South Horn - Bronze/Silver Coffer / Patch 5.5（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004811_hr1.tex"
   },
   {
     "id": "minion-417",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with The Art of Reflection -Histories Unwritten- Artbook / Patch 5.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004817_hr1.tex"
   },
   {
     "id": "minion-416",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with Death Unto Dawn Original Soundtrack / Patch 5.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004816_hr1.tex"
   },
   {
     "id": "minion-412",
     "name": "",
     "sourceType": "Gold Saucer",
     "sourceDetail": "[Gold Saucer] 21,000 MGP (only available during the \"The Make It Rain Campaign\" event) / Patch 5.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004812_hr1.tex"
   },
   {
     "id": "minion-408",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Mine, Mine, Mine / Patch 5.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004808_hr1.tex"
   },
   {
     "id": "minion-410",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Double-backwards Somersault / Patch 5.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004810_hr1.tex"
   },
   {
     "id": "minion-409",
     "name": "",
     "sourceType": "Wondrous Tails",
     "sourceDetail": "[Wondrous Tails] 150 Faux Leaves / [Deep Dungeon] Pilgrim's Traverse - Gold Sack / [Wondrous Tails] 1 Khloe's Silver Certificate of Commendation / Patch 5.5（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004809_hr1.tex"
   },
   {
     "id": "minion-404",
     "name": "",
     "sourceType": "Bozja",
     "sourceDetail": "[Bozja] Delubrum Reginae (Savage) / Patch 5.45（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004804_hr1.tex"
   },
   {
     "id": "minion-406",
     "name": "",
     "sourceType": "Skybuilders",
     "sourceDetail": "[Skybuilders] Kupo of Fortune / Patch 5.41（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004806_hr1.tex"
   },
   {
     "id": "minion-397",
     "name": "",
     "sourceType": "Voyages",
     "sourceDetail": "[Voyages] Subaquatic Voyages - Sea of Jade (M/R), Sirensong Sea (K) / Patch 5.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004797_hr1.tex"
   },
   {
     "id": "minion-398",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] Eden's Promise: Eternity / [Raid] Eden's Promise: Eternity (Savage) / Patch 5.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004798_hr1.tex"
   },
   {
     "id": "minion-407",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Treasure Hunt] The Shifting Oubliettes of Lyhe Ghiah / Patch 5.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004807_hr1.tex"
   },
   {
     "id": "minion-396",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] On a Boat IV / Patch 5.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004796_hr1.tex"
   },
   {
     "id": "minion-377",
     "name": "",
     "sourceType": "FATE",
     "sourceDetail": "[FATE] Gramsol - The Crystarium - 400 Bicolor Gemstones / Patch 5.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004777_hr1.tex"
   },
   {
     "id": "minion-405",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Matoya's Relict / [Deep Dungeon] Pilgrim's Traverse - Gold Sack / Patch 5.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004805_hr1.tex"
   },
   {
     "id": "minion-389",
     "name": "",
     "sourceType": "Bozja",
     "sourceDetail": "[Bozja] Southern Front Lockbox / [Occult Crescent] South Horn - Silver Coffer / Patch 5.35（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004789_hr1.tex"
   },
   {
     "id": "minion-383",
     "name": "",
     "sourceType": "Bozja",
     "sourceDetail": "[Bozja] Castrum Lacus Litore / [Occult Crescent] South Horn - Silver Coffer / Patch 5.35（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004783_hr1.tex"
   },
   {
     "id": "minion-388",
     "name": "",
     "sourceType": "Skybuilders",
     "sourceDetail": "[Skybuilders] Kupo of Fortune / Patch 5.31（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004788_hr1.tex"
   },
   {
     "id": "minion-384",
     "name": "",
     "sourceType": "Skybuilders",
     "sourceDetail": "[Skybuilders] Kupo of Fortune / Patch 5.31（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004784_hr1.tex"
   },
   {
     "id": "minion-395",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] The Puppets' Bunker / Patch 5.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004795_hr1.tex"
   },
   {
     "id": "minion-394",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] The Puppets' Bunker / Patch 5.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004794_hr1.tex"
   },
   {
     "id": "minion-393",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Yo-kai Watch Collaboration / Patch 5.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004793_hr1.tex"
   },
   {
     "id": "minion-392",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Yo-kai Watch Collaboration / Patch 5.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004792_hr1.tex"
   },
   {
     "id": "minion-391",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Yo-kai Watch Collaboration / Patch 5.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004791_hr1.tex"
   },
   {
     "id": "minion-390",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Yo-kai Watch Collaboration / Patch 5.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004790_hr1.tex"
   },
   {
     "id": "minion-380",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Mizutt - Watts's Anvil (Lakeland) - 8 Hammered Frogments (Rank 4) / Patch 5.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004780_hr1.tex"
   },
   {
     "id": "minion-386",
     "name": "",
     "sourceType": "Other",
     "sourceDetail": "[Other] Gardening / [Venture] Quick Exploration / Patch 5.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004786_hr1.tex"
   },
   {
     "id": "minion-382",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] The Rising (2020) / [Premium] Online Store / Patch 5.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004782_hr1.tex"
   },
   {
     "id": "minion-381",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] Unto the Morrow / Patch 5.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004781_hr1.tex"
   },
   {
     "id": "minion-387",
     "name": "",
     "sourceType": "Wondrous Tails",
     "sourceDetail": "[Wondrous Tails] 150 Faux Leaves / Patch 5.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004787_hr1.tex"
   },
   {
     "id": "minion-385",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Heroes' Gauntlet / Patch 5.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004785_hr1.tex"
   },
   {
     "id": "minion-378",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Crafting in the Air / Patch 5.21",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004778_hr1.tex"
   },
   {
     "id": "minion-363",
     "name": "",
     "sourceType": "Skybuilders",
     "sourceDetail": "[Skybuilders] Enie - The Firmament - 1,200 Skybuilders' Scrips / [Skybuilders] Fête Present / [Cosmic Exploration] Bronze Ancient Record - Oizys / Patch 5.21（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004763_hr1.tex"
   },
   {
     "id": "minion-367",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Gathering in the Air / Patch 5.21",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004767_hr1.tex"
   },
   {
     "id": "minion-373",
     "name": "",
     "sourceType": "Skybuilders",
     "sourceDetail": "[Skybuilders] Kupo of Fortune / Patch 5.21（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004773_hr1.tex"
   },
   {
     "id": "minion-372",
     "name": "",
     "sourceType": "Skybuilders",
     "sourceDetail": "[Skybuilders] Kupo of Fortune / Patch 5.21（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004772_hr1.tex"
   },
   {
     "id": "minion-379",
     "name": "",
     "sourceType": "Gold Saucer",
     "sourceDetail": "[Gold Saucer] 30,000 MGP / Patch 5.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004779_hr1.tex"
   },
   {
     "id": "minion-374",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Anamnesis Anyder / Patch 5.2（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004774_hr1.tex"
   },
   {
     "id": "minion-368",
     "name": "",
     "sourceType": "FATE",
     "sourceDetail": "[FATE] Sul Lad - Lydha Lran (Il Mheg) - 400 Bicolor Gemstones (Rank 3) / Patch 5.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004768_hr1.tex"
   },
   {
     "id": "minion-376",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with The Art of Reflection -Histories Forsaken- Artbook / Patch 5.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004776_hr1.tex"
   },
   {
     "id": "minion-332",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] Eden's Verse: Refulgence / [Raid] Eden's Verse: Refulgence (Savage) / Patch 5.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004732_hr1.tex"
   },
   {
     "id": "minion-371",
     "name": "",
     "sourceType": "Voyages",
     "sourceDetail": "[Voyages] Subaquatic Voyages - Sea of Ash (P), Sea of Jade (D/T), Sirensong Sea (C), South Indigo Deep (J) / Patch 5.2（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004771_hr1.tex"
   },
   {
     "id": "minion-375",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] No More Fish in the Sea I / Patch 5.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004775_hr1.tex"
   },
   {
     "id": "minion-370",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Yuqurl Manl - Hopl's Stopple (The Rak'tika Greatwood) - 8 Qitari Compliments (Rank 8) / Patch 5.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004770_hr1.tex"
   },
   {
     "id": "minion-369",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Yuqurl Manl - Hopl's Stopple (The Rak'tika Greatwood) - 8 Qitari Compliments (Rank 4) / Patch 5.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004769_hr1.tex"
   },
   {
     "id": "minion-366",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Treasure Hunt] The Dungeons of Lyhe Ghiah / [Treasure Hunt] The Shifting Oubliettes of Lyhe Ghiah / [Deep Dungeon] Pilgrim's Traverse - Gold Sack / Patch 5.2（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004766_hr1.tex"
   },
   {
     "id": "minion-358",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] Blue Scream of Death / [Hunts] Maudlin Latool Ja - Ul'dah - 400 Allied Seals / Patch 5.15",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004758_hr1.tex"
   },
   {
     "id": "minion-360",
     "name": "",
     "sourceType": "Skybuilders",
     "sourceDetail": "[Skybuilders] Enie - The Firmament - 1,200 Skybuilders' Scrips / Patch 5.11",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004760_hr1.tex"
   },
   {
     "id": "minion-357",
     "name": "",
     "sourceType": "Skybuilders",
     "sourceDetail": "[Skybuilders] Enie - The Firmament - 1,200 Skybuilders' Scrips / [Skybuilders] Fête Present / [Cosmic Exploration] Bronze/Silver Ancient Record - Oizys / Patch 5.11（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004757_hr1.tex"
   },
   {
     "id": "minion-365",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] The Copied Factory / Patch 5.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004765_hr1.tex"
   },
   {
     "id": "minion-364",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] The Copied Factory / Patch 5.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004764_hr1.tex"
   },
   {
     "id": "minion-354",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Jul Oul - Lydha Lran (Il Mheg) - 8 Fae Fancies (Rank 6) / Patch 5.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004754_hr1.tex"
   },
   {
     "id": "minion-362",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Highland Exploration XXV / Patch 5.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004762_hr1.tex"
   },
   {
     "id": "minion-359",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Waterside Exploration XXV / Patch 5.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004759_hr1.tex"
   },
   {
     "id": "minion-356",
     "name": "",
     "sourceType": "Voyages",
     "sourceDetail": "[Voyages] Subaquatic Voyages - Sea of Ash (M/N/P), Sea of Jade (E/P), Sirensong Sea (B) / [Deep Dungeon] Eureka Orthos - Bronze/Silver Sack / [Occult Crescent] South Horn - Silver Coffer / Patch 5.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004756_hr1.tex"
   },
   {
     "id": "minion-361",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Grand Cosmos / [Deep Dungeon] Eureka Orthos - Bronze/Silver Sack / [Occult Crescent] South Horn - Bronze/Silver Coffer / Patch 5.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004761_hr1.tex"
   },
   {
     "id": "minion-355",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Field Exploration XXV / [Deep Dungeon] Eureka Orthos - Bronze/Silver Sack / [Occult Crescent] South Horn - Bronze/Silver Coffer / [Deep Dungeon] Pilgrim's Traverse - Gold Sack / Patch 5.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004755_hr1.tex"
   },
   {
     "id": "minion-353",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Woodland Exploration XXV / [Deep Dungeon] Eureka Orthos - Bronze/Silver Sack / [Occult Crescent] South Horn - Silver Coffer / Patch 5.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004753_hr1.tex"
   },
   {
     "id": "minion-348",
     "name": "",
     "sourceType": "Voyages",
     "sourceDetail": "[Voyages] Subaquatic Voyages - Sea of Ash (E/I/K/R), Sirensong Sea (H) / [Bozja] Zadnor Lockbox / [Occult Crescent] South Horn - Bronze/Silver Coffer / Patch 5.05（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004748_hr1.tex"
   },
   {
     "id": "minion-331",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] The Rising (2019) / [Premium] Online Store / Patch 5.05",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004731_hr1.tex"
   },
   {
     "id": "minion-335",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Treasure Hunt] The Dungeons of Lyhe Ghiah / Patch 5.05（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004735_hr1.tex"
   },
   {
     "id": "minion-341",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] Eden's Gate: Sepulture / [Raid] Eden's Gate: Sepulture (Savage) / Patch 5.01",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004741_hr1.tex"
   },
   {
     "id": "minion-346",
     "name": "",
     "sourceType": "FATE",
     "sourceDetail": "[FATE] Fathard - Eulmore - 6 Archaeotania's Horn (FATE \"The Head, The Tail, the Whole Damned Thing\" - The Tempest) / Patch 5.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004746_hr1.tex"
   },
   {
     "id": "minion-351",
     "name": "",
     "sourceType": "FATE",
     "sourceDetail": "[FATE] Fathard - Eulmore - 6 Formidable Cog (FATE \"A Finale Most Formidable\" - Kholusia) / Patch 5.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004751_hr1.tex"
   },
   {
     "id": "minion-306",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] Shadowbringers / Patch 5.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004706_hr1.tex"
   },
   {
     "id": "minion-325",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Shadowbringers Collector's Edition / Patch 5.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004725_hr1.tex"
   },
   {
     "id": "minion-343",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with Shadowbringers Original Soundtrack / Patch 5.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004743_hr1.tex"
   },
   {
     "id": "minion-326",
     "name": "",
     "sourceType": "Hunts",
     "sourceDetail": "[Hunts] Xylle (The Crystarium) / Ilfroy (Eulmore) - 800 Sacks of Nuts / Patch 5.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004726_hr1.tex"
   },
   {
     "id": "minion-342",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Trial] Giant Beaver - Il Mheg - 1 Dancing Wing (Requires Quest \"And Then There Were None\") / Patch 5.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004742_hr1.tex"
   },
   {
     "id": "minion-349",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Amaurot / [Deep Dungeon] Eureka Orthos - Bronze/Silver Sack / [Occult Crescent] South Horn - Bronze Coffer / [Deep Dungeon] Pilgrim's Traverse - Gold Sack / Patch 5.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004749_hr1.tex"
   },
   {
     "id": "minion-340",
     "name": "",
     "sourceType": "Hunts",
     "sourceDetail": "[Hunts] Xylle (The Crystarium) / Ilfroy (Eulmore) - 800 Sacks of Nuts / Patch 5.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004740_hr1.tex"
   },
   {
     "id": "minion-350",
     "name": "",
     "sourceType": "FATE",
     "sourceDetail": "[FATE] Nacille - Fanow (The Rak'tika Greatwood) - 400 Bicolor Gemstones (Rank 3) / Patch 5.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004750_hr1.tex"
   },
   {
     "id": "minion-337",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] Protectors of the Wood / Patch 5.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004737_hr1.tex"
   },
   {
     "id": "minion-334",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Qitana Ravel / [Bozja] Zadnor Lockbox / [Deep Dungeon] Eureka Orthos - Bronze/Silver Sack / [Occult Crescent] South Horn - Bronze/Silver Coffer / [Deep Dungeon] Pilgrim's Traverse - Silver Sack / Patch 5.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004734_hr1.tex"
   },
   {
     "id": "minion-333",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Holminster Switch / [Deep Dungeon] Eureka Orthos - Bronze/Silver Sack / [Occult Crescent] South Horn - Bronze/Silver Coffer / [Deep Dungeon] Pilgrim's Traverse - Silver Sack / Patch 5.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004733_hr1.tex"
   },
   {
     "id": "minion-345",
     "name": "",
     "sourceType": "Wondrous Tails",
     "sourceDetail": "[Wondrous Tails] 1 Khloe's Silver Certificate of Commendation / Patch 5.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004745_hr1.tex"
   },
   {
     "id": "minion-344",
     "name": "",
     "sourceType": "Wondrous Tails",
     "sourceDetail": "[Wondrous Tails] 1 Khloe's Silver Certificate of Commendation / Patch 5.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004744_hr1.tex"
   },
   {
     "id": "minion-352",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Mt. Gulg / [Occult Crescent] South Horn - Bronze/Silver Coffer / Patch 5.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004752_hr1.tex"
   },
   {
     "id": "minion-347",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Dohn Mheg / [Deep Dungeon] Eureka Orthos - Bronze/Silver Sack / [Occult Crescent] South Horn - Bronze/Silver Coffer / Patch 5.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004747_hr1.tex"
   },
   {
     "id": "minion-339",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Akadaemia Anyder / [Deep Dungeon] Eureka Orthos - Bronze/Silver Sack / [Occult Crescent] South Horn - Silver Coffer / Patch 5.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004739_hr1.tex"
   },
   {
     "id": "minion-338",
     "name": "",
     "sourceType": "FATE",
     "sourceDetail": "[FATE] Halden - Twine (Amh Araeng) - 400 Bicolor Gemstones (Rank 3) / Patch 5.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004738_hr1.tex"
   },
   {
     "id": "minion-336",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Malikah's Well / [Deep Dungeon] Eureka Orthos - Bronze/Silver Sack / [Occult Crescent] South Horn - Bronze/Silver Coffer / [Deep Dungeon] Pilgrim's Traverse - Silver/Gold Sack / Patch 5.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004736_hr1.tex"
   },
   {
     "id": "minion-328",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Shikitahe - Tamamizu (The Ruby Sea) - 5 Kojin Sango (Rank 9) / Patch 4.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004728_hr1.tex"
   },
   {
     "id": "minion-320",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with The Art of the Revolution -Eastern Memories- / Patch 4.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004720_hr1.tex"
   },
   {
     "id": "minion-322",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Madhura - Castellum Velodyna (The Fringes) - 7 Ananta Dreamstaves (Rank 9) / Patch 4.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004722_hr1.tex"
   },
   {
     "id": "minion-323",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Shikitahe - Tamamizu (The Ruby Sea) - 5 Kojin Sango (Rank 9) / Patch 4.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004723_hr1.tex"
   },
   {
     "id": "minion-319",
     "name": "",
     "sourceType": "Eureka",
     "sourceDetail": "[Eureka] Hydatos Lockbox / [Eureka] Moisture-warped Lockbox - Eureka Hydatos / Patch 4.5（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004719_hr1.tex"
   },
   {
     "id": "minion-318",
     "name": "",
     "sourceType": "Eureka",
     "sourceDetail": "[Eureka] The Baldesion Arsenal (Eureka Hydatos) - Absolute Virtue Chest / Patch 4.5（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004718_hr1.tex"
   },
   {
     "id": "minion-270",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] The Orbonne Monastery / Patch 4.45",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004670_hr1.tex"
   },
   {
     "id": "minion-310",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Fan Festival 2018-19 / [Premium] Online Store / Patch 4.45",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004710_hr1.tex"
   },
   {
     "id": "minion-309",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Fan Festival 2018-19 / [Premium] Online Store / Patch 4.45",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004709_hr1.tex"
   },
   {
     "id": "minion-324",
     "name": "",
     "sourceType": "PvP",
     "sourceDetail": "[PvP] 15,000 Wolf Marks / Patch 4.45",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004724_hr1.tex"
   },
   {
     "id": "minion-321",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Ghimlyt Dark / [Bozja] Southern Front Lockbox / Zadnor Lockbox / [Deep Dungeon] Eureka Orthos - Bronze/Silver Sack / [Occult Crescent] South Horn - Bronze/Silver Coffer / Patch 4.45（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004721_hr1.tex"
   },
   {
     "id": "minion-314",
     "name": "",
     "sourceType": "Eureka",
     "sourceDetail": "[Eureka] FATE \"You Do Know Jack\" - Eureka Pyros / [Occult Crescent] South Horn - Silver Coffer / Patch 4.45（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004714_hr1.tex"
   },
   {
     "id": "minion-327",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Weaver - The Wreath of Snakes (Extreme) / [Bozja] Southern Front Lockbox / Zadnor Lockbox / [Occult Crescent] South Horn - Bronze Coffer / [Cosmic Exploration] Bronze/Silver Ancient Record - Auxesia / Patch 4.45（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004727_hr1.tex"
   },
   {
     "id": "minion-329",
     "name": "",
     "sourceType": "Voyages",
     "sourceDetail": "[Voyages] Subaquatic Voyages - Deep-sea Site (W), Sea of Ash (F/G/Q), Sea of Jade (A) / [Bozja] Southern Front Lockbox / Zadnor Lockbox / [Occult Crescent] South Horn - Bronze/Silver Coffer / Patch 4.45（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004729_hr1.tex"
   },
   {
     "id": "minion-330",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Treasure Hunt] The Lost Canals of Uznair / [Treasure Hunt] The Hidden Canals of Uznair / [Treasure Hunt] The Shifting Altars of Uznair / [Occult Crescent] North Horn Silver Coffer / Patch 4.45（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004730_hr1.tex"
   },
   {
     "id": "minion-317",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Shadowbringers Pre-order / Patch 4.45",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004717_hr1.tex"
   },
   {
     "id": "minion-315",
     "name": "",
     "sourceType": "Eureka",
     "sourceDetail": "[Eureka] Pyros Lockbox / [Eureka] Heat-warped Lockbox - Eureka Pyros / [Occult Crescent] South Horn - Bronze/Silver Coffer / Patch 4.45（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004715_hr1.tex"
   },
   {
     "id": "minion-311",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Fan Festival 2018-19 / [Premium] Online Store / Patch 4.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004711_hr1.tex"
   },
   {
     "id": "minion-308",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] All Saints' Wake (2018) / [Premium] Online Store / Patch 4.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004708_hr1.tex"
   },
   {
     "id": "minion-307",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] All Saints' Wake (2018) / [Premium] Online Store / Patch 4.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004707_hr1.tex"
   },
   {
     "id": "minion-304",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] To Kweh under Distant Skies / Patch 4.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004704_hr1.tex"
   },
   {
     "id": "minion-303",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Weaver - Hell's Kier (Extreme) / [Bozja] Southern Front Lockbox / Zadnor Lockbox / [Occult Crescent] South Horn - Bronze/Silver Coffer / Patch 4.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004703_hr1.tex"
   },
   {
     "id": "minion-316",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Treasure Hunt] The Lost Canals of Uznair / [Treasure Hunt] The Hidden Canals of Uznair / [Treasure Hunt] The Shifting Altars of Uznair / Patch 4.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004716_hr1.tex"
   },
   {
     "id": "minion-305",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] Alphascape V4.0 / [Raid] Alphascape V4.0 (Savage) / Patch 4.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004705_hr1.tex"
   },
   {
     "id": "minion-312",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Saint Mocianne's Arboretum (Hard) / [Bozja] Southern Front Lockbox / Zadnor Lockbox / [Deep Dungeon] Eureka Orthos - Bronze/Silver Sack / [Occult Crescent] South Horn - Bronze/Silver Coffer / Patch 4.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004712_hr1.tex"
   },
   {
     "id": "minion-313",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Attend a Ceremony of Eternal Bonding (Gold/Platinum) / Patch 4.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004713_hr1.tex"
   },
   {
     "id": "minion-199",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Itinerant Moogle / Patch 4.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004611_hr1.tex"
   },
   {
     "id": "minion-301",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Trial] The Great Hunt (Extreme) / Patch 4.36",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004693_hr1.tex"
   },
   {
     "id": "minion-300",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] The New King on the Block / Patch 4.36",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004692_hr1.tex"
   },
   {
     "id": "minion-296",
     "name": "",
     "sourceType": "Eureka",
     "sourceDetail": "[Eureka] Pagos Lockbox / [Occult Crescent] South Horn - Bronze/Silver Coffer / Patch 4.36（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004691_hr1.tex"
   },
   {
     "id": "minion-295",
     "name": "",
     "sourceType": "Eureka",
     "sourceDetail": "[Eureka] Happy Bunny Lockbox - Eureka Pagos / Patch 4.36（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004690_hr1.tex"
   },
   {
     "id": "minion-293",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] The Rising (2018) / [Premium] Online Store / Patch 4.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004697_hr1.tex"
   },
   {
     "id": "minion-292",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Deep Dungeon] Confederate Custodian - Crick (The Ruby Sea) - 10 Empyrean Potsherds / Patch 4.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004695_hr1.tex"
   },
   {
     "id": "minion-291",
     "name": "",
     "sourceType": "PvP",
     "sourceDetail": "[PvP] 15,000 Wolf Marks / Patch 4.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004700_hr1.tex"
   },
   {
     "id": "minion-294",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Weaver / [Cosmic Exploration] Bronze/Silver Ancient Record - Auxesia / Patch 4.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004696_hr1.tex"
   },
   {
     "id": "minion-282",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Weaver / [Cosmic Exploration] Bronze/Silver Ancient Record - Auxesia / Patch 4.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004682_hr1.tex"
   },
   {
     "id": "minion-298",
     "name": "",
     "sourceType": "Wondrous Tails",
     "sourceDetail": "[Wondrous Tails] 1 Khloe's Bronze Certificate of Commendation / Patch 4.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004698_hr1.tex"
   },
   {
     "id": "minion-297",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with Stormblood Original Soundtrack / Patch 4.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004699_hr1.tex"
   },
   {
     "id": "minion-302",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Gyosho - Dhoro Iloh (The Azim Steppe) - 7 Namazu Koban (Rank 4) / Patch 4.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004694_hr1.tex"
   },
   {
     "id": "minion-299",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] The Ridorana Lighthouse / Patch 4.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004702_hr1.tex"
   },
   {
     "id": "minion-290",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Swallow's Compass / [Bozja] Southern Front Lockbox / Zadnor Lockbox / [Deep Dungeon] Eureka Orthos - Bronze/Silver Sack / Patch 4.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004701_hr1.tex"
   },
   {
     "id": "minion-286",
     "name": "",
     "sourceType": "Eureka",
     "sourceDetail": "[Eureka] Anemos Lockbox / [Eureka] FATE \"Short Serket 2\" - Eureka Anemos / [Occult Crescent] South Horn - Bronze/Silver Coffer / Patch 4.25（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004686_hr1.tex"
   },
   {
     "id": "minion-287",
     "name": "",
     "sourceType": "Eureka",
     "sourceDetail": "[Eureka] Anemos Lockbox / [Eureka] FATE \"The Shadow over Anemos\" - Eureka Anemos / [Occult Crescent] South Horn - Bronze/Silver Coffer / Patch 4.25（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004687_hr1.tex"
   },
   {
     "id": "minion-285",
     "name": "",
     "sourceType": "Eureka",
     "sourceDetail": "[Eureka] Anemos Lockbox / [Eureka] FATE \"Wine and Honey\" - Eureka Anemos / [Occult Crescent] South Horn - Bronze Coffer / Patch 4.25（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004685_hr1.tex"
   },
   {
     "id": "minion-278",
     "name": "",
     "sourceType": "Voyages",
     "sourceDetail": "[Voyages] Subaquatic Voyages - Deep-Sea Site (I), Sea of Ash (T), Sea of Jade (B) / [Bozja] Southern Front Lockbox / Zadnor Lockbox / [Occult Crescent] South Horn - Bronze/Silver Coffer / [Crafting] Crafted by Blacksmith / [Cosmic Exploration] Bronze/Silver Ancient Record - Oizys / Patch 4.2（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004678_hr1.tex"
   },
   {
     "id": "minion-280",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Hatching-tide (2018) / [Premium] Online Store / Patch 4.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004680_hr1.tex"
   },
   {
     "id": "minion-251",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with The Art of the Revolution -Western Memories- / Patch 4.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004651_hr1.tex"
   },
   {
     "id": "minion-284",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Weaver - The Jade Stoa (Extreme) / [Bozja] Southern Front Lockbox / Zadnor Lockbox / [Occult Crescent] South Horn - Bronze/Silver Coffer / [Cosmic Exploration] Bronze/Silver Ancient Record - Auxesia / Patch 4.2（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004684_hr1.tex"
   },
   {
     "id": "minion-277",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Madhura - Castellum Velodyna (The Fringes) - 7 Ananta Dreamstaves (Rank 4) / Patch 4.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004677_hr1.tex"
   },
   {
     "id": "minion-289",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Treasure Hunt] The Hidden Canals of Uznair / Patch 4.2（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004689_hr1.tex"
   },
   {
     "id": "minion-283",
     "name": "",
     "sourceType": "Voyages",
     "sourceDetail": "[Voyages] Subaquatic Voyages - Deep-sea Site (E/G/K/S/U/AA), Sea of Ash (S), Sea of Jade (C), Sirensong Sea (I) / [Bozja] Southern Front Lockbox / Zadnor Lockbox / [Occult Crescent] South Horn - Bronze/Silver Coffer / Patch 4.2（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004683_hr1.tex"
   },
   {
     "id": "minion-288",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Jonathas - Old Gridania - 2 Achievement Certificates / Patch 4.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004688_hr1.tex"
   },
   {
     "id": "minion-279",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Hells' Lid / [Bozja] Southern Front Lockbox / Zadnor Lockbox / [Deep Dungeon] Eureka Orthos - Bronze/Silver Sack / [Occult Crescent] South Horn - Bronze/Silver Coffer / Patch 4.2（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004679_hr1.tex"
   },
   {
     "id": "minion-281",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] Sigmascape V4.0 / [Raid] Sigmascape V4.0 (Savage) / Patch 4.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004681_hr1.tex"
   },
   {
     "id": "minion-268",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Field Exploration XXII / [Bozja] Southern Front Lockbox / [Occult Crescent] South Horn - Bronze Coffer / Patch 4.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004668_hr1.tex"
   },
   {
     "id": "minion-264",
     "name": "",
     "sourceType": "Wondrous Tails",
     "sourceDetail": "[Wondrous Tails] 1 Khloe's Bronze Certificate of Commendation / Patch 4.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004664_hr1.tex"
   },
   {
     "id": "minion-276",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] Return of the Bull / Patch 4.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004676_hr1.tex"
   },
   {
     "id": "minion-275",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Weaver - The Minstrel Balad: Shinryu's Domain / [Bozja] Southern Front Lockbox / Zadnor Lockbox / [Occult Crescent] South Horn - Bronze/Silver Coffer / [Cosmic Exploration] Bronze/Silver Ancient Record - Auxesia / Patch 4.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004675_hr1.tex"
   },
   {
     "id": "minion-265",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Weaver - Thok ast Thok (Extreme) / [Bozja] Southern Front Lockbox / [Occult Crescent] South Horn - Bronze/Silver Coffer / [Cosmic Exploration] Silver Ancient Record - Auxesia / Patch 4.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004665_hr1.tex"
   },
   {
     "id": "minion-266",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Shikitahe - Tamamizu (The Ruby Sea) - 5 Kojin Sango (Rank 5) / Patch 4.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004666_hr1.tex"
   },
   {
     "id": "minion-273",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Waterside Exploration XXII / [Bozja] Southern Front Lockbox / Zadnor Lockbox / [Occult Crescent] South Horn - Bronze Coffer / Patch 4.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004673_hr1.tex"
   },
   {
     "id": "minion-272",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Drowned City of Skalla / [Bozja] Southern Front Lockbox / Zadnor Lockbox / [Deep Dungeon] Eureka Orthos - Bronze/Silver Sack / [Occult Crescent] South Horn - Bronze/Silver Coffer / Patch 4.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004672_hr1.tex"
   },
   {
     "id": "minion-271",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Woodland Exploration XXII / [Bozja] Southern Front Lockbox / Zadnor Lockbox / [Occult Crescent] South Horn - Bronze/Silver Coffer / Patch 4.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004671_hr1.tex"
   },
   {
     "id": "minion-267",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Highland Exploration XXII / [Bozja] Southern Front Lockbox / Zadnor Lockbox / [Occult Crescent] South Horn - Bronze Coffer / Patch 4.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004667_hr1.tex"
   },
   {
     "id": "minion-274",
     "name": "",
     "sourceType": "FATE",
     "sourceDetail": "[FATE] Eschina - Rhalgr's Reach - 5 Ixion Horns (FATE \"A Horse Outside\" - The Lochs) / Patch 4.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004674_hr1.tex"
   },
   {
     "id": "minion-269",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Treasure Hunt] The Hidden Canals of Uznair / Patch 4.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004669_hr1.tex"
   },
   {
     "id": "minion-250",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] The Rising (2017) / [Premium] Online Store / Patch 4.05",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004650_hr1.tex"
   },
   {
     "id": "minion-248",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] The Rising (2017) / [Premium] Online Store / Patch 4.05",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004648_hr1.tex"
   },
   {
     "id": "minion-253",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Treasure Hunt] Timeworn Gazelleskin Map / Patch 4.05（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004653_hr1.tex"
   },
   {
     "id": "minion-259",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] Deltascape V4.0 / [Raid] Deltascape V4.0 (Savage) / Patch 4.01",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004659_hr1.tex"
   },
   {
     "id": "minion-238",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Stormblood Collector's Edition / Patch 4.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004639_hr1.tex"
   },
   {
     "id": "minion-239",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Stormblood Pre-order / Patch 4.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004640_hr1.tex"
   },
   {
     "id": "minion-257",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Castrum Abania / Patch 4.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004657_hr1.tex"
   },
   {
     "id": "minion-255",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Weaver / [Cosmic Exploration] Bronze Ancient Record - Oizys or Auxesia / Patch 4.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004655_hr1.tex"
   },
   {
     "id": "minion-252",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Doma Castle / Patch 4.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004652_hr1.tex"
   },
   {
     "id": "minion-260",
     "name": "",
     "sourceType": "Wondrous Tails",
     "sourceDetail": "[Wondrous Tails] 1 Khloe's Bronze Certificate of Commendation / Patch 4.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004660_hr1.tex"
   },
   {
     "id": "minion-249",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Kugane Castle / Patch 4.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004649_hr1.tex"
   },
   {
     "id": "minion-262",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Weaver - Emanation (Extreme) / [Deep Dungeon] Heaven-on-High - Silver/Gold Sack / [Cosmic Exploration] Silver Ancient Record - Auxesia / Patch 4.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004662_hr1.tex"
   },
   {
     "id": "minion-261",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Weaver - The Pool of Tribute (Extreme) / [Deep Dungeon] Heaven-on-High - Any Sack / [Cosmic Exploration] Bronze Ancient Record - Auxesia / Patch 4.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004661_hr1.tex"
   },
   {
     "id": "minion-263",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Weaver - The Limitless Blue (Extreme) / [Deep Dungeon] Heaven-on-High - Silver/Gold Sack / Patch 4.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004663_hr1.tex"
   },
   {
     "id": "minion-256",
     "name": "",
     "sourceType": "Hunts",
     "sourceDetail": "[Hunts] Leuekin (Rhalgr's Reach) / Estrild (Kugane) - 800 Centurio Seals / Patch 4.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004656_hr1.tex"
   },
   {
     "id": "minion-247",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Bardam's Mettle / [Deep Dungeon] Heaven-on-High - Silver Sack / [Island Sanctuary] Sanctuary Materiel Container / Patch 4.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004647_hr1.tex"
   },
   {
     "id": "minion-258",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Sirensong Sea / [Deep Dungeon] Heaven-on-High - Silver/Gold Sack / [Island Sanctuary] Sanctuary Materiel Container / Patch 4.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004658_hr1.tex"
   },
   {
     "id": "minion-241",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Highland Exploration XIX - XXII / [Venture] Woodland Exploration XIX - XXII / [Venture] Waterside Exploration XIX - XXII / [Deep Dungeon] Heaven-on-High - Silver/Gold Sack / [Island Sanctuary] Sanctuary Materiel Container / Patch 4.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004641_hr1.tex"
   },
   {
     "id": "minion-246",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Field Exploration XX - XXII / [Deep Dungeon] Heaven-on-High - Silver Sack / [Island Sanctuary] Sanctuary Materiel Container / Patch 4.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004646_hr1.tex"
   },
   {
     "id": "minion-243",
     "name": "",
     "sourceType": "Hunts",
     "sourceDetail": "[Hunts] Leuekin (Rhalgr's Reach) / Estrild (Kugane) - 800 Centurio Seals / Patch 4.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004643_hr1.tex"
   },
   {
     "id": "minion-242",
     "name": "",
     "sourceType": "FATE",
     "sourceDetail": "[FATE] Eschina - Rhalgr's Reach - 3 Sassho-seki Fragments (FATEs \"Outfoxed\" and \"Foxy Lady\" - Yanxia) / Patch 4.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004642_hr1.tex"
   },
   {
     "id": "minion-254",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Temple of the Fist / Patch 4.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004654_hr1.tex"
   },
   {
     "id": "minion-245",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Shisui of the Violet Tides / [Deep Dungeon] Heaven-on-High - Silver/Gold Sack / [Island Sanctuary] Sanctuary Materiel Container / Patch 4.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004645_hr1.tex"
   },
   {
     "id": "minion-244",
     "name": "",
     "sourceType": "Gathering",
     "sourceDetail": "[Gathering] Gathered by Fisher / [Deep Dungeon] Heaven-on-High - Gold Sack / [Island Sanctuary] Sanctuary Materiel Container / [Cosmic Exploration] Bronze Ancient Record - Oizys or Auxesia / Patch 4.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004644_hr1.tex"
   },
   {
     "id": "minion-237",
     "name": "",
     "sourceType": "Gathering",
     "sourceDetail": "[Gathering] Gathered by Fisher / [Deep Dungeon] Heaven-on-High - Silver Sack / [Island Sanctuary] Sanctuary Materiel Container / [Cosmic Exploration] Bronze/Silver Ancient Record - Oizys / Patch 4.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004638_hr1.tex"
   },
   {
     "id": "minion-194",
     "name": "",
     "sourceType": "Skybuilders",
     "sourceDetail": "[Skybuilders] Enie - The Firmament - 800 Skybuilders' Scrips / Patch 3.55b",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004613_hr1.tex"
   },
   {
     "id": "minion-190",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Deep Dungeon] Heaven-on-High - Silver Sack / [Skybuilders] 800 Skybuilders' Scrips / [Cosmic Exploration] Bronze Ancient Record - Oizys or Auxesia / Patch 3.55b（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004603_hr1.tex"
   },
   {
     "id": "minion-229",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with The Art of Ishgard -The Scars of War- / Patch 3.55a",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004629_hr1.tex"
   },
   {
     "id": "minion-240",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] How Can I Help III / Patch 3.55a",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004635_hr1.tex"
   },
   {
     "id": "minion-234",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Mama Said Knock You Out III / Patch 3.55a",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004634_hr1.tex"
   },
   {
     "id": "minion-220",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Fan Festival 2016-17 / [Premium] Online Store / Patch 3.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004620_hr1.tex"
   },
   {
     "id": "minion-236",
     "name": "",
     "sourceType": "Purchase",
     "sourceDetail": "[Purchase] Magic Pot - The Isles of Umbra (Western La Noscea) - 1 Hi-Elixir / Patch 3.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004637_hr1.tex"
   },
   {
     "id": "minion-231",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] Body and Soul / Patch 3.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004631_hr1.tex"
   },
   {
     "id": "minion-227",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Valentione's Day (2017) / [Premium] Online Store / Patch 3.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004627_hr1.tex"
   },
   {
     "id": "minion-230",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] If I Could Turn Back Time / Patch 3.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004630_hr1.tex"
   },
   {
     "id": "minion-233",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with The Far Edge of Fate Original Soundtrack / Patch 3.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004633_hr1.tex"
   },
   {
     "id": "minion-228",
     "name": "",
     "sourceType": "Wondrous Tails",
     "sourceDetail": "[Wondrous Tails] 1 Khloe's Bronze Certificate of Commendation / Patch 3.5（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004628_hr1.tex"
   },
   {
     "id": "minion-235",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Mogmul Mogbelly - Bahrr Lehs (The Churning Mists) - 30,000 Gil (Rank 9) / Patch 3.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004636_hr1.tex"
   },
   {
     "id": "minion-232",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] Dun Scaith / Patch 3.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004632_hr1.tex"
   },
   {
     "id": "minion-226",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Baelsar's Wall / [Skybuilders] Kupo of Fortune / [Skybuilders] Fête Present / Patch 3.5（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004626_hr1.tex"
   },
   {
     "id": "minion-222",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Fan Festival 2016-17 / [Premium] Online Store / Patch 3.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004622_hr1.tex"
   },
   {
     "id": "minion-221",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Fan Festival 2016-17 / [Premium] Online Store / Patch 3.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004621_hr1.tex"
   },
   {
     "id": "minion-214",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with Encyclopaedia Eorzea / Patch 3.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004614_hr1.tex"
   },
   {
     "id": "minion-219",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Deep Dungeon] The Palace of the Dead - Iron/Silver/Gold Sack / Patch 3.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004619_hr1.tex"
   },
   {
     "id": "minion-224",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] An Ending to Mark a New Beginning / Patch 3.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004624_hr1.tex"
   },
   {
     "id": "minion-218",
     "name": "",
     "sourceType": "Wondrous Tails",
     "sourceDetail": "[Wondrous Tails] 1 Khloe's Bronze Certificate of Commendation / Patch 3.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004618_hr1.tex"
   },
   {
     "id": "minion-217",
     "name": "",
     "sourceType": "Wondrous Tails",
     "sourceDetail": "[Wondrous Tails] 1 Khloe's Bronze Certificate of Commendation / Patch 3.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004617_hr1.tex"
   },
   {
     "id": "minion-215",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] Alexander - The Soul of the Creator / [Raid] Alexander - The Soul of the Creator (Savage) / Patch 3.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004615_hr1.tex"
   },
   {
     "id": "minion-216",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Xelphatol / [Deep Dungeon] Heaven-on-High - Silver Sack / [Skybuilders] Kupo of Fortune / [Island Sanctuary] Sanctuary Materiel Container / Patch 3.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004616_hr1.tex"
   },
   {
     "id": "minion-225",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] All Saints' Wake (2016) / [Premium] Online Store / Patch 3.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004625_hr1.tex"
   },
   {
     "id": "minion-212",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Yo-kai Watch Collaboration / Patch 3.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004589_hr1.tex"
   },
   {
     "id": "minion-211",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Yo-kai Watch Collaboration / Patch 3.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004593_hr1.tex"
   },
   {
     "id": "minion-210",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Yo-kai Watch Collaboration / Patch 3.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004585_hr1.tex"
   },
   {
     "id": "minion-209",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Yo-kai Watch Collaboration / Patch 3.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004583_hr1.tex"
   },
   {
     "id": "minion-208",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Yo-kai Watch Collaboration / Patch 3.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004590_hr1.tex"
   },
   {
     "id": "minion-207",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Yo-kai Watch Collaboration / Patch 3.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004588_hr1.tex"
   },
   {
     "id": "minion-206",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Yo-kai Watch Collaboration / Patch 3.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004595_hr1.tex"
   },
   {
     "id": "minion-205",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Yo-kai Watch Collaboration / Patch 3.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004587_hr1.tex"
   },
   {
     "id": "minion-204",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Yo-kai Watch Collaboration / Patch 3.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004591_hr1.tex"
   },
   {
     "id": "minion-203",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Yo-kai Watch Collaboration / Patch 3.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004594_hr1.tex"
   },
   {
     "id": "minion-202",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Yo-kai Watch Collaboration / Patch 3.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004592_hr1.tex"
   },
   {
     "id": "minion-201",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Yo-kai Watch Collaboration / Patch 3.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004586_hr1.tex"
   },
   {
     "id": "minion-200",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Yo-kai Watch Collaboration / Patch 3.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004584_hr1.tex"
   },
   {
     "id": "minion-192",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] The Rising (2016) / [Premium] Online Store / Patch 3.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004605_hr1.tex"
   },
   {
     "id": "minion-177",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] The Rising (2016) / [Premium] Online Store / Patch 3.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004596_hr1.tex"
   },
   {
     "id": "minion-198",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Deep Dungeon] E-Una-Kotor - Quarrymill (South Shroud) - 3 Gelmorran Potsherds / Patch 3.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004610_hr1.tex"
   },
   {
     "id": "minion-196",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Deep Dungeon] E-Una-Kotor - Quarrymill (South Shroud) - 3 Gelmorran Potsherds / Patch 3.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004608_hr1.tex"
   },
   {
     "id": "minion-187",
     "name": "",
     "sourceType": "Gold Saucer",
     "sourceDetail": "[Gold Saucer] 30,000 MGP / Patch 3.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004600_hr1.tex"
   },
   {
     "id": "minion-188",
     "name": "",
     "sourceType": "Gathering",
     "sourceDetail": "[Gathering] Gathered by Fisher / [Cosmic Exploration] Bronze/Silver Ancient Record - Auxesia / Patch 3.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004601_hr1.tex"
   },
   {
     "id": "minion-191",
     "name": "",
     "sourceType": "PvP",
     "sourceDetail": "[PvP] 15,000 Wolf Marks / Patch 3.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004604_hr1.tex"
   },
   {
     "id": "minion-193",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] Litany of Peace / Patch 3.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004606_hr1.tex"
   },
   {
     "id": "minion-186",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Weaver - The Akh Afah Amphitheatre (Extreme) / [Deep Dungeon] Heaven-on-High - Silver/Gold Sack / [Cosmic Exploration] Bronze Ancient Record - Auxesia / Patch 3.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004599_hr1.tex"
   },
   {
     "id": "minion-185",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Weaver / [Deep Dungeon] Heaven-on-High - Silver/Gold Sack / [Cosmic Exploration] Bronze/Silver Ancient Record - Auxesia / Patch 3.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004598_hr1.tex"
   },
   {
     "id": "minion-184",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Mogmul Mogbelly - Bahrr Lehs (The Churning Mists) - 30,000 Gil (Rank 7) / Patch 3.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004597_hr1.tex"
   },
   {
     "id": "minion-197",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Treasure Hunt] The Aquapolis / [Deep Dungeon] Heaven-on-High - Silver Sack / [Skybuilders] Kupo of Fortune / [Skybuilders] Fête Present / [Island Sanctuary] Sanctuary Materiel Container / Patch 3.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004609_hr1.tex"
   },
   {
     "id": "minion-195",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] The Weeping City of Mhach / Patch 3.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004607_hr1.tex"
   },
   {
     "id": "minion-189",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Hullbreaker Isle (Hard) / [Skybuilders] Kupo of Fortune / Patch 3.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004602_hr1.tex"
   },
   {
     "id": "minion-121",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Online Store / Patch 3.25",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004556_hr1.tex"
   },
   {
     "id": "minion-103",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Online Store / Patch 3.25",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004491_hr1.tex"
   },
   {
     "id": "minion-182",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with Heavensward Original Soundtrack / Patch 3.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004581_hr1.tex"
   },
   {
     "id": "minion-174",
     "name": "",
     "sourceType": "Gold Saucer",
     "sourceDetail": "[Gold Saucer] 30,000 MGP / Patch 3.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004575_hr1.tex"
   },
   {
     "id": "minion-171",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Weaver / [Deep Dungeon] Heaven-on-High - Silver Sack / [Cosmic Exploration] Silver Ancient Record - Auxesia / Patch 3.2（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004574_hr1.tex"
   },
   {
     "id": "minion-170",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Weaver - The Navel (Hard) / [Deep Dungeon] Heaven-on-High - Gold/Platinum Sack / [Cosmic Exploration] Bronze/Silver Ancient Record - Auxesia / Patch 3.2（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004573_hr1.tex"
   },
   {
     "id": "minion-169",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Weaver - The Howling Eye (Hard) / [Deep Dungeon] Heaven-on-High - Gold/Platinum Sack / [Cosmic Exploration] Bronze/Silver Ancient Record - Auxesia / Patch 3.2（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004572_hr1.tex"
   },
   {
     "id": "minion-156",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Vath Stickpeddler - Loth ast Vath (The Dravanian Forelands) - 30,000 Gil (Rank 7) / Patch 3.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004570_hr1.tex"
   },
   {
     "id": "minion-175",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Vath Stickpeddler - Loth ast Vath (The Dravanian Forelands) - 30,000 Gil (Rank 4) / Patch 3.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004571_hr1.tex"
   },
   {
     "id": "minion-176",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] Alexander - The Burden of the Son (Savage) / Patch 3.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004576_hr1.tex"
   },
   {
     "id": "minion-183",
     "name": "",
     "sourceType": "PvP",
     "sourceDetail": "[PvP] Crystalline Conflict: Random Drop / Patch 3.2（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004582_hr1.tex"
   },
   {
     "id": "minion-181",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] The Word of the Mother / Patch 3.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004580_hr1.tex"
   },
   {
     "id": "minion-180",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Lost City of Amdapor (Hard) / [Deep Dungeon] Heaven-on-High - Silver/Gold Sack / [Skybuilders] Kupo of Fortune / [Skybuilders] Fête Present / Patch 3.2（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004579_hr1.tex"
   },
   {
     "id": "minion-179",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Antitower / Patch 3.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004578_hr1.tex"
   },
   {
     "id": "minion-178",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Antitower / [Eureka] FATE \"Creepy Doll\" - Eureka Pyros / Patch 3.2（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004577_hr1.tex"
   },
   {
     "id": "minion-161",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with The Art of Ishgard -Stone and Steel- / Patch 3.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004561_hr1.tex"
   },
   {
     "id": "minion-173",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] As Goes Light, So Goes Darkness / Patch 3.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004568_hr1.tex"
   },
   {
     "id": "minion-168",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Weaver - The Bowl of Embers (Hard) / [Deep Dungeon] Heaven-on-High - Gold/Platinum Sack / [Cosmic Exploration] Bronze/Silver Ancient Record - Auxesia / Patch 3.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004567_hr1.tex"
   },
   {
     "id": "minion-172",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Luna Vanu - Ok' Gundu Nakki (The Sea of Clouds) - 30,000 Gil (Rank 7) / Patch 3.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004569_hr1.tex"
   },
   {
     "id": "minion-135",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Luna Vanu - Ok' Gundu Nakki (The Sea of Clouds) - 30,000 Gil (Rank 4) / Patch 3.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004557_hr1.tex"
   },
   {
     "id": "minion-158",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Weaver / [Cosmic Exploration] Bronze/Silver Ancient Record - Oizys / Patch 3.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004559_hr1.tex"
   },
   {
     "id": "minion-164",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] The Road of Verminion I / Patch 3.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004564_hr1.tex"
   },
   {
     "id": "minion-162",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Deep Dungeon] Heaven-on-High - Silver/Gold Sack / [Skybuilders] Enie - The Firmament - 800 Skybuilders' Scrips / [Island Sanctuary] Sanctuary Materiel Container / [Cosmic Exploration] Bronze/Silver Ancient Record - Oizys / Patch 3.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004562_hr1.tex"
   },
   {
     "id": "minion-160",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] The Void Ark / Patch 3.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004560_hr1.tex"
   },
   {
     "id": "minion-165",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Challenge Accepted / Patch 3.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004565_hr1.tex"
   },
   {
     "id": "minion-166",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Saint Mocianne's Arboretum / [Deep Dungeon] Heaven-on-High - Silver/Gold Sack / [Island Sanctuary] Sanctuary Materiel Container / Patch 3.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004566_hr1.tex"
   },
   {
     "id": "minion-163",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] A Load of Verminion II / Patch 3.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004563_hr1.tex"
   },
   {
     "id": "minion-157",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Treasure Hunt] Timeworn Dragonskin Map / [Treasure Hunt] The Aquapolis / [Deep Dungeon] The Palace of the Dead - Bronze Sack / [Skybuilders] Enie - The Firmament - 800 Skybuilders' Scrips / [Cosmic Exploration] Bronze/Silver Ancient Record - Oizys / Patch 3.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004558_hr1.tex"
   },
   {
     "id": "minion-167",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Jonathas - Old Gridania - 2 Achievement Certificates / Patch 3.07",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004549_hr1.tex"
   },
   {
     "id": "minion-150",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] The Rising (2015) / [Premium] Online Store / Patch 3.07",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004543_hr1.tex"
   },
   {
     "id": "minion-159",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] All Saints' Wake (2015) / [Premium] Online Store / Patch 3.07",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004548_hr1.tex"
   },
   {
     "id": "minion-145",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] The Rising (2015) / [Premium] Online Store / Patch 3.05",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004538_hr1.tex"
   },
   {
     "id": "minion-132",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Online Store / Patch 3.01",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004526_hr1.tex"
   },
   {
     "id": "minion-131",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Online Store / Patch 3.01",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004520_hr1.tex"
   },
   {
     "id": "minion-147",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Armorer / Patch 3.01（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004540_hr1.tex"
   },
   {
     "id": "minion-129",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Heavensward Collector's Edition / Patch 3.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004525_hr1.tex"
   },
   {
     "id": "minion-140",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Carpenter / [Skybuilders] Kupo of Fortune / [Cosmic Exploration] Bronze/Silver Ancient Record - Oizys / Patch 3.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004533_hr1.tex"
   },
   {
     "id": "minion-154",
     "name": "",
     "sourceType": "FATE",
     "sourceDetail": "[FATE] FATE \"On Dangerous Ground\" - The Sea of Clouds / Patch 3.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004547_hr1.tex"
   },
   {
     "id": "minion-149",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] Do It for Gilly / Patch 3.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004542_hr1.tex"
   },
   {
     "id": "minion-152",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with Topaz Carbuncle Plushie / Patch 3.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004545_hr1.tex"
   },
   {
     "id": "minion-151",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with Emerald Carbuncle Plushie / Patch 3.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004544_hr1.tex"
   },
   {
     "id": "minion-133",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] A Difference of Opinion / Patch 3.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004527_hr1.tex"
   },
   {
     "id": "minion-130",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] In Search of Iceheart / Patch 3.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004519_hr1.tex"
   },
   {
     "id": "minion-138",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Neverreap / [Deep Dungeon] The Palace of the Dead - Bronze Sack / [Treasure Hunt] The Aquapolis / [Skybuilders] Kupo of Fortune / [Skybuilders] Fête Present / Patch 3.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004531_hr1.tex"
   },
   {
     "id": "minion-137",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Fractal Continuum / [Treasure Hunt] The Aquapolis / [Deep Dungeon] The Palace of the Dead - Bronze Sack / [Skybuilders] Fête Present / Patch 3.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004530_hr1.tex"
   },
   {
     "id": "minion-146",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Waterside Exploration XVIII and XIX / [Deep Dungeon] Heaven-on-High - Silver Sack / Patch 3.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004539_hr1.tex"
   },
   {
     "id": "minion-141",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Aery / [Deep Dungeon] The Palace of the Dead - Bronze Sack / [Treasure Hunt] The Aquapolis / Patch 3.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004534_hr1.tex"
   },
   {
     "id": "minion-134",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Vault / [Deep Dungeon] The Palace of the Dead - Bronze Sack / [Treasure Hunt] The Aquapolis / Patch 3.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004528_hr1.tex"
   },
   {
     "id": "minion-144",
     "name": "",
     "sourceType": "Hunts",
     "sourceDetail": "[Hunts] Ardolain - The Forgotten Knight (Ishgard) - 400 Centurio Seals / Patch 3.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004537_hr1.tex"
   },
   {
     "id": "minion-143",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Armorer / [Cosmic Exploration] Bronze Ancient Record - Oizys or Auxesia / Patch 3.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004536_hr1.tex"
   },
   {
     "id": "minion-142",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Great Gubal Library / [Deep Dungeon] The Palace of the Dead - Bronze Sack / [Treasure Hunt] The Aquapolis / Patch 3.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004535_hr1.tex"
   },
   {
     "id": "minion-139",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Sohm Al / [Deep Dungeon] The Palace of the Dead - Bronze Sack / [Treasure Hunt] The Aquapolis / [Skybuilders] Kupo of Fortune / [Skybuilders] Fête Present / Patch 3.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004532_hr1.tex"
   },
   {
     "id": "minion-136",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Alchemist - Timeworn Wyvernskin Map / [Skybuilders] Kupo of Fortune / [Skybuilders] Fête Present / [Cosmic Exploration] Bronze Ancient Record - Oizys or Auxesia / Patch 3.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004529_hr1.tex"
   },
   {
     "id": "minion-148",
     "name": "",
     "sourceType": "Hunts",
     "sourceDetail": "[Hunts] Ardolain - The Forgotten Knight (Ishgard) - 400 Centurio Seals / Patch 3.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004541_hr1.tex"
   },
   {
     "id": "minion-155",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with Before the Fall Original Soundtrack / Patch 3.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004523_hr1.tex"
   },
   {
     "id": "minion-128",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Heavensward Pre-order / Patch 3.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004524_hr1.tex"
   },
   {
     "id": "minion-117",
     "name": "",
     "sourceType": "Gold Saucer",
     "sourceDetail": "[Gold Saucer] 10,000 MGP / Patch 2.51",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004511_hr1.tex"
   },
   {
     "id": "minion-20",
     "name": "",
     "sourceType": "Gold Saucer",
     "sourceDetail": "[Gold Saucer] 20,000 MGP / Patch 2.51",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004514_hr1.tex"
   },
   {
     "id": "minion-100",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Blacksmith - The Binding Coil of Bahamut -Turn 1, 2, 4 and 5 / [Cosmic Exploration] Silver Ancient Record - Oizys / Patch 2.5（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004516_hr1.tex"
   },
   {
     "id": "minion-119",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] The Rising Chorus / Patch 2.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004518_hr1.tex"
   },
   {
     "id": "minion-122",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Trial] Battle in the Big Keep / Patch 2.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004521_hr1.tex"
   },
   {
     "id": "minion-21",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] Her Last Vow / Patch 2.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004515_hr1.tex"
   },
   {
     "id": "minion-101",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] The World of Darkness / Patch 2.5",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004517_hr1.tex"
   },
   {
     "id": "minion-116",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Attend a Ceremony of Eternal Bonding (Gold/Platinum) / Patch 2.45",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004513_hr1.tex"
   },
   {
     "id": "minion-105",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] The Starlight Celebration (2014) / [Premium] Online Store / Patch 2.45",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004505_hr1.tex"
   },
   {
     "id": "minion-84",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Jonathas - Old Gridania - 2 Achievement Certificates / Patch 2.45",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004499_hr1.tex"
   },
   {
     "id": "minion-109",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Online Store / Patch 2.45",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004503_hr1.tex"
   },
   {
     "id": "minion-104",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Trial] The Dragon's Neck / Patch 2.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004504_hr1.tex"
   },
   {
     "id": "minion-118",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Out of a Bind I / Patch 2.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004512_hr1.tex"
   },
   {
     "id": "minion-115",
     "name": "",
     "sourceType": "Gathering",
     "sourceDetail": "[Gathering] Desynthesize a Ninja Betta / Patch 2.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004510_hr1.tex"
   },
   {
     "id": "minion-110",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Waterside Exploration XIV - XXV / Patch 2.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004507_hr1.tex"
   },
   {
     "id": "minion-95",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Weaver / [Cosmic Exploration] Bronze Ancient Record - Oizys / Patch 2.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004485_hr1.tex"
   },
   {
     "id": "minion-112",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Sunken Temple of Qarn (Hard) / [Deep Dungeon] The Palace of the Dead - Bronze Sack / [Treasure Hunt] The Aquapolis / Patch 2.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004509_hr1.tex"
   },
   {
     "id": "minion-111",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Woodland Exploration XIV - XVIII / Patch 2.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004508_hr1.tex"
   },
   {
     "id": "minion-57",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Sastasha (Hard) / [Treasure Hunt] The Aquapolis / Patch 2.4（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004462_hr1.tex"
   },
   {
     "id": "minion-106",
     "name": "",
     "sourceType": "Gold Saucer",
     "sourceDetail": "[Gold Saucer] 20,000 MGP / Patch 2.4",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004506_hr1.tex"
   },
   {
     "id": "minion-113",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with The Art of Eorzea -Another Dawn- / Patch 2.38",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004497_hr1.tex"
   },
   {
     "id": "minion-108",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Online Store / Patch 2.38",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004502_hr1.tex"
   },
   {
     "id": "minion-107",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Online Store / Patch 2.38",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004501_hr1.tex"
   },
   {
     "id": "minion-91",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Online Store / Patch 2.38",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004500_hr1.tex"
   },
   {
     "id": "minion-114",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with Delivery Moogle Plushie / Patch 2.38",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004498_hr1.tex"
   },
   {
     "id": "minion-127",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Sahagin Vendor - Novv's Nursery (Western La Noscea) - 25,000 Gil (Rank 8) / Patch 2.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004496_hr1.tex"
   },
   {
     "id": "minion-126",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Kobold Vendor - 789th Order Dig (Outer La Noscea) - 25,000 Gil (Rank 8) / Patch 2.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004495_hr1.tex"
   },
   {
     "id": "minion-59",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Ixali Vendor - Ehcatl (North Shroud) - 25,000 Gil (Rank 7) / Patch 2.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004474_hr1.tex"
   },
   {
     "id": "minion-125",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Ixali Vendor - Ehcatl (North Shroud) - 25,000 Gil (Rank 8) / Patch 2.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004494_hr1.tex"
   },
   {
     "id": "minion-124",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Amalj'aa Vendor - Ring of Ash (Southern Thanalan) - 25,000 Gil (Rank 8) / Patch 2.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004492_hr1.tex"
   },
   {
     "id": "minion-123",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Sylphic Vendor - Little Solace (East Shroud) - 25,000 Gil (Rank 8) / Patch 2.35",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004493_hr1.tex"
   },
   {
     "id": "minion-92",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Raid] Syrcus Tower / Patch 2.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004482_hr1.tex"
   },
   {
     "id": "minion-96",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Highland Exploration XIV / [Deep Dungeon] Heaven-on-High - Silver Sack / Patch 2.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004486_hr1.tex"
   },
   {
     "id": "minion-85",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Jonathas - Old Gridania - 2 Achievement Certificates / Patch 2.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004476_hr1.tex"
   },
   {
     "id": "minion-99",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] The Rising (2014) / [Premium] Online Store / Patch 2.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004489_hr1.tex"
   },
   {
     "id": "minion-98",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] The Rising (2014) / [Premium] Online Store / Patch 2.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004488_hr1.tex"
   },
   {
     "id": "minion-49",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Jonathas - Old Gridania - 2 Achievement Certificates / Patch 2.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004443_hr1.tex"
   },
   {
     "id": "minion-97",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Deep Dungeon] The Palace of the Dead - Bronze Sack / [Treasure Hunt] Unhidden Leather Map / [Treasure Hunt] The Aquapolis / [Skybuilders] Fête Present / Patch 2.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004487_hr1.tex"
   },
   {
     "id": "minion-94",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Field Exploration XIV, XV, XIX / Patch 2.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004484_hr1.tex"
   },
   {
     "id": "minion-102",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Hullbreaker Isle / Patch 2.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004490_hr1.tex"
   },
   {
     "id": "minion-93",
     "name": "",
     "sourceType": "Hunts",
     "sourceDetail": "[Hunts] Hunt Billmaster - Any Grand Company Headquarters - 440 Allied Seals / Patch 2.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004483_hr1.tex"
   },
   {
     "id": "minion-83",
     "name": "",
     "sourceType": "Gold Saucer",
     "sourceDetail": "[Gold Saucer] 10,000 MGP / Patch 2.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004473_hr1.tex"
   },
   {
     "id": "minion-82",
     "name": "",
     "sourceType": "Hunts",
     "sourceDetail": "[Hunts] Hunt Billmaster - Any Grand Company Headquarters - 500 Allied Seals / Patch 2.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004475_hr1.tex"
   },
   {
     "id": "minion-45",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] Thwack-a-Mole / Patch 2.3",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004440_hr1.tex"
   },
   {
     "id": "minion-90",
     "name": "",
     "sourceType": "Other",
     "sourceDetail": "[Other] Gardening / Patch 2.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004481_hr1.tex"
   },
   {
     "id": "minion-89",
     "name": "",
     "sourceType": "Other",
     "sourceDetail": "[Other] Gardening / Patch 2.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004480_hr1.tex"
   },
   {
     "id": "minion-88",
     "name": "",
     "sourceType": "Other",
     "sourceDetail": "[Other] Gardening / Patch 2.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004479_hr1.tex"
   },
   {
     "id": "minion-87",
     "name": "",
     "sourceType": "Other",
     "sourceDetail": "[Other] Gardening / Patch 2.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004478_hr1.tex"
   },
   {
     "id": "minion-86",
     "name": "",
     "sourceType": "Other",
     "sourceDetail": "[Other] Gardening / Patch 2.3（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004477_hr1.tex"
   },
   {
     "id": "minion-40",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Out of Sight Out of Mind / Patch 2.28",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004435_hr1.tex"
   },
   {
     "id": "minion-77",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Jonathas - Old Gridania - 2 Achievement Certificates / Patch 2.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004467_hr1.tex"
   },
   {
     "id": "minion-81",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Carpenter / [Skybuilders] Kupo of Fortune / Patch 2.2（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004471_hr1.tex"
   },
   {
     "id": "minion-66",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Weaver / [Skybuilders] Kupo of Fortune / [Skybuilders] Fête Present / [Cosmic Exploration] Bronze/Silver Ancient Record - Oizys / Patch 2.2（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004466_hr1.tex"
   },
   {
     "id": "minion-65",
     "name": "",
     "sourceType": "Purchase",
     "sourceDetail": "[Purchase] Magic Pot - The Isles of Umbra (Western La Noscea) - 1 Elixir / Patch 2.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004465_hr1.tex"
   },
   {
     "id": "minion-76",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Jonathas - Old Gridania - 2 Achievement Certificates / Patch 2.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004468_hr1.tex"
   },
   {
     "id": "minion-61",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Sahagin Vendor - Novv's Nursery (Western La Noscea) - 25,000 Gil (Rank 4) / Patch 2.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004464_hr1.tex"
   },
   {
     "id": "minion-60",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Kobold Vendor - 789th Order Dig (Outer La Noscea) - 25,000 Gil (Rank 4) / Patch 2.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004463_hr1.tex"
   },
   {
     "id": "minion-78",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with A Realm Reborn Original Soundtrack / Patch 2.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004469_hr1.tex"
   },
   {
     "id": "minion-80",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Brayflox's Longstop (Hard) / [Deep Dungeon] The Palace of the Dead - Bronze Sack / [Treasure Hunt] The Aquapolis / Patch 2.2（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004470_hr1.tex"
   },
   {
     "id": "minion-56",
     "name": "",
     "sourceType": "リテイナー・地図",
     "sourceDetail": "[Venture] Field Exploration XIII / [Venture] Highland Exploration XIII / [Venture] Waterside Exploration XIII / [Deep Dungeon] The Palace of the Dead - Bronze Sack / [Treasure Hunt] The Aquapolis / Patch 2.2（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004461_hr1.tex"
   },
   {
     "id": "minion-79",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] A Realm Reborn Collector's Edition / Patch 2.2",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004472_hr1.tex"
   },
   {
     "id": "minion-62",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Dragon Quest X Collaboration / Patch 2.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004455_hr1.tex"
   },
   {
     "id": "minion-63",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Final Fantasy XI Collaboration / [Premium] Online Store / Patch 2.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004456_hr1.tex"
   },
   {
     "id": "minion-67",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Jonathas - Old Gridania - 2 Achievement Certificates / Patch 2.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004458_hr1.tex"
   },
   {
     "id": "minion-64",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Little Ladies' Day (2014) / [Premium] Online Store / Patch 2.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004457_hr1.tex"
   },
   {
     "id": "minion-71",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Jonathas - Old Gridania - 2 Achievement Certificates / Patch 2.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004459_hr1.tex"
   },
   {
     "id": "minion-58",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Amalj'aa Vendor - Ring of Ash (Southern Thanalan) - 25,000 Gil (Rank 4) / Patch 2.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004454_hr1.tex"
   },
   {
     "id": "minion-50",
     "name": "",
     "sourceType": "Allied Society",
     "sourceDetail": "[Allied Society] Sylphic Vendor - Little Solace (East Shroud) - 25,000 Gil (Rank 4) / Patch 2.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004449_hr1.tex"
   },
   {
     "id": "minion-16",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Deep Dungeon] The Palace of the Dead - Bronze Sack / [Treasure Hunt] Timeworn Peisteskin Map / [Treasure Hunt] Timeworn Dragonskin Map / [Treasure Hunt] The Aquapolis / Patch 2.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004416_hr1.tex"
   },
   {
     "id": "minion-47",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Copperbell Mines (Hard) / Patch 2.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004451_hr1.tex"
   },
   {
     "id": "minion-35",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] Man's Best Fiend / Patch 2.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004450_hr1.tex"
   },
   {
     "id": "minion-32",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] It's Possibly a Primal / Patch 2.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004428_hr1.tex"
   },
   {
     "id": "minion-27",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Deep Dungeon] The Palace of the Dead - Bronze Sack / [Treasure Hunt] Timeworn Toadskin Map / [Treasure Hunt] The Aquapolis / Patch 2.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004423_hr1.tex"
   },
   {
     "id": "minion-23",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Deep Dungeon] The Palace of the Dead - Bronze Sack / [Treasure Hunt] Timeworn Boarskin Map / [Treasure Hunt] The Aquapolis / Patch 2.1（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004453_hr1.tex"
   },
   {
     "id": "minion-19",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] Curiosity Killed the Coeurl / Patch 2.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004452_hr1.tex"
   },
   {
     "id": "minion-75",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Leaving a Good Impression II / Patch 2.1",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004460_hr1.tex"
   },
   {
     "id": "minion-51",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Jonathas - Old Gridania - 2 Achievement Certificates / Patch 2.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004444_hr1.tex"
   },
   {
     "id": "minion-55",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] Item code included with Before Meteor Original Soundtrack / Patch 2.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004447_hr1.tex"
   },
   {
     "id": "minion-43",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Goldsmith / [Cosmic Exploration] Silver Ancient Record - Oizys / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004438_hr1.tex"
   },
   {
     "id": "minion-52",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] The Gridanian Envoy / [Quest] The Lominsan Envoy / [Quest] The Ul'dahn Envoy / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004445_hr1.tex"
   },
   {
     "id": "minion-4",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] A Realm Reborn Pre-order / Patch 2.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004404_hr1.tex"
   },
   {
     "id": "minion-8",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Bump on a Log: Immortal Flames / Patch 2.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004408_hr1.tex"
   },
   {
     "id": "minion-7",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Bump on a Log: Order of the Twin Adder / Patch 2.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004407_hr1.tex"
   },
   {
     "id": "minion-6",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Bump on a Log: Maelstrom / Patch 2.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004406_hr1.tex"
   },
   {
     "id": "minion-2",
     "name": "",
     "sourceType": "Purchase",
     "sourceDetail": "[Purchase] Minion Trader - The Gold Saucer - 2,400 Gil / [Purchase] Maisenta (Gridania) / Roarich (Ul'dah) / Bango Zango (Limsa Lominsa) - 2,400 Gil / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004401_hr1.tex"
   },
   {
     "id": "minion-53",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Weaver / [Cosmic Exploration] Bronze Ancient Record - Oizys or Auxesia / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004446_hr1.tex"
   },
   {
     "id": "minion-46",
     "name": "",
     "sourceType": "シーズナル",
     "sourceDetail": "[Event] Heavensturn (2015) / [Premium] Online Store / Patch 2.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004441_hr1.tex"
   },
   {
     "id": "minion-44",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] Amdapor Keep / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004439_hr1.tex"
   },
   {
     "id": "minion-42",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Wanderer's Palace / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004437_hr1.tex"
   },
   {
     "id": "minion-41",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] It Was a Very Good Year / Patch 2.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004436_hr1.tex"
   },
   {
     "id": "minion-39",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Weaver / [Cosmic Exploration] Bronze Ancient Record - Oizys or Auxesia / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004434_hr1.tex"
   },
   {
     "id": "minion-38",
     "name": "",
     "sourceType": "Gathering",
     "sourceDetail": "[Gathering] Gathered by Miner / [Cosmic Exploration] Bronze/Silver Ancient Record - Oizys / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004433_hr1.tex"
   },
   {
     "id": "minion-48",
     "name": "",
     "sourceType": "Gathering",
     "sourceDetail": "[Gathering] Gathered by Botanist / [Cosmic Exploration] Bronze Ancient Record - Oizys or Auxesia / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004442_hr1.tex"
   },
   {
     "id": "minion-37",
     "name": "",
     "sourceType": "Purchase",
     "sourceDetail": "[Purchase] Auriana - Mor Dhona - 3 Allagan Tomestones of Poetics / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004432_hr1.tex"
   },
   {
     "id": "minion-36",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Jonathas - Old Gridania - 2 Achievement Certificates / Patch 2.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004431_hr1.tex"
   },
   {
     "id": "minion-34",
     "name": "",
     "sourceType": "FATE",
     "sourceDetail": "[FATE] FATE \"It's Not Lupus\" - Eastern La Noscea / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004430_hr1.tex"
   },
   {
     "id": "minion-33",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] Zombies Are People Too / Patch 2.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004429_hr1.tex"
   },
   {
     "id": "minion-31",
     "name": "",
     "sourceType": "FATE",
     "sourceDetail": "[FATE] FATE \"The Eyes Have It\" - Coerthas Central Highlands / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004427_hr1.tex"
   },
   {
     "id": "minion-30",
     "name": "",
     "sourceType": "Gathering",
     "sourceDetail": "[Gathering] Gathered by Fisher / [Cosmic Exploration] Bronze Ancient Record - Oizys or Auxesia / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004426_hr1.tex"
   },
   {
     "id": "minion-29",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Armorer / [Cosmic Exploration] Bronze/Silver Ancient Record - Oizys / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004425_hr1.tex"
   },
   {
     "id": "minion-28",
     "name": "",
     "sourceType": "Purchase",
     "sourceDetail": "[Purchase] Auriana - Mor Dhona - 3 Allagan Tomestones of Poetics / [Event] Hatching-tide (2016) / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004424_hr1.tex"
   },
   {
     "id": "minion-26",
     "name": "",
     "sourceType": "Purchase",
     "sourceDetail": "[Purchase] Junkmonger Nonoroon - Poor Maid's Mill (Upper La Noscea) - 2,400 Gil (Requires FATE \"Poor Maid's Misfortune\") / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004422_hr1.tex"
   },
   {
     "id": "minion-25",
     "name": "",
     "sourceType": "Purchase",
     "sourceDetail": "[Purchase] Boughbury Trader - Redbelly Hive (South Shroud) - 2,400 Gil (Requires FATE \"Clearing the Hive\") / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004421_hr1.tex"
   },
   {
     "id": "minion-24",
     "name": "",
     "sourceType": "Gathering",
     "sourceDetail": "[Gathering] Gathered by Fisher / [Cosmic Exploration] Bronze/Silver Ancient Record - Oizys / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004420_hr1.tex"
   },
   {
     "id": "minion-22",
     "name": "",
     "sourceType": "クラフト・採集",
     "sourceDetail": "[Crafting] Crafted by Goldsmith / [Cosmic Exploration] Bronze Ancient Record - Oizys / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004419_hr1.tex"
   },
   {
     "id": "minion-18",
     "name": "",
     "sourceType": "FATE",
     "sourceDetail": "[FATE] FATE \"Go, Go, Gorgimera\" - Northern Thanalan / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004418_hr1.tex"
   },
   {
     "id": "minion-17",
     "name": "",
     "sourceType": "Purchase",
     "sourceDetail": "[Purchase] Auriana - Mor Dhona - 3 Allagan Tomestones of Poetics / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004417_hr1.tex"
   },
   {
     "id": "minion-15",
     "name": "",
     "sourceType": "クエスト",
     "sourceDetail": "[Quest] Occupational Hazards / Patch 2.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004415_hr1.tex"
   },
   {
     "id": "minion-14",
     "name": "",
     "sourceType": "FATE",
     "sourceDetail": "[FATE] FATE \"Lazy for You\" - East Shroud / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004414_hr1.tex"
   },
   {
     "id": "minion-13",
     "name": "",
     "sourceType": "Purchase",
     "sourceDetail": "[Purchase] Chachamun - Highbridge (Eastern Thanalan) - 2,400 Gil (Requires FATE \"Attack on Highbridge: Act III\") / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004413_hr1.tex"
   },
   {
     "id": "minion-12",
     "name": "",
     "sourceType": "ID・コンテンツ",
     "sourceDetail": "[Dungeon] The Aurum Vale / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004412_hr1.tex"
   },
   {
     "id": "minion-5",
     "name": "",
     "sourceType": "Premium",
     "sourceDetail": "[Premium] A Realm Reborn Collector's Edition / Patch 2.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004405_hr1.tex"
   },
   {
     "id": "minion-1",
     "name": "",
     "sourceType": "Purchase",
     "sourceDetail": "[Purchase] Minion Trader - The Gold Saucer - 2,400 Gil / [Purchase] Maisenta (Gridania) / Roarich (Ul'dah) / Bango Zango (Limsa Lominsa) - 2,400 Gil / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004403_hr1.tex"
   },
   {
     "id": "minion-54",
     "name": "",
     "sourceType": "交換・ショップ",
     "sourceDetail": "[Achievement] Jonathas - Old Gridania - 2 Achievement Certificates / Patch 2.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004448_hr1.tex"
   },
   {
     "id": "minion-11",
     "name": "",
     "sourceType": "Purchase",
     "sourceDetail": "[Purchase] Flame Quartermaster - Ul'dah - 20,000 Flame Seals / Patch 2.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004411_hr1.tex"
   },
   {
     "id": "minion-10",
     "name": "",
     "sourceType": "Purchase",
     "sourceDetail": "[Purchase] Serpent Quartermaster - Gridania - 20,000 Serpent Seals / Patch 2.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004410_hr1.tex"
   },
   {
     "id": "minion-9",
     "name": "",
     "sourceType": "Purchase",
     "sourceDetail": "[Purchase] Storm Quartermaster - Limsa Lominsa - 20,000 Storm Seals / Patch 2.0",
-    "tradeable": false
+    "tradeable": false,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004409_hr1.tex"
   },
   {
     "id": "minion-3",
     "name": "",
     "sourceType": "Purchase",
     "sourceDetail": "[Purchase] Minion Trader - The Gold Saucer - 2,400 Gil / [Purchase] Maisenta (Gridania) / Roarich (Ul'dah) / Bango Zango (Limsa Lominsa) - 2,400 Gil / Patch 2.0（マーケット取引可）",
-    "tradeable": true
+    "tradeable": true,
+    "icon": "https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F004000%2F004402_hr1.tex"
   }
 ]
