@@ -21,9 +21,7 @@ jobs:
           node-version: "22"
 
       - name: Generate data/minions.json
-        run: |
-          mkdir -p data
-          node fetch_minions.mjs > data/minions.json
+        run: node fetch_minions.mjs
 
       - name: Commit and push if changed
         run: |
