@@ -1,11 +1,8 @@
-
 name: Update Minions JSON
 
 on:
   schedule:
-    # 毎日 21:00 UTC（日本時間 翌日 06:00）に実行
     - cron: "0 21 * * *"
-  # GitHub の Actions タブから手動実行したいとき用
   workflow_dispatch:
 
 permissions:
