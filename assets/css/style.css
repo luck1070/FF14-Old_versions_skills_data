@@ -21,6 +21,27 @@ body {
         padding: 10px; /* スマホでは両サイドの余白を狭くして広く使う */
     }
 
+    /* バージョン選択カードをスマホでは縦並びにする */
+    .version-select-grid {
+        flex-direction: column;
+    }
+
+    /* ジョブ一覧をスマホでは2列グリッドに揃える */
+    .job-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+
+    .job-card {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px 8px;
+        font-size: 13px;
+        text-align: center;
+    }
+
     /* 並び替えコントロールをスマホでは縦並びにする */
     .skill-controls {
         flex-direction: column;
@@ -31,9 +52,9 @@ body {
         width: 100%; /* セレクトボックスをいっぱいに広げて押しやすくする */
     }
 
-    /* スマホではスキルカードの最小幅を少し小さくして、横に2〜3個並びやすくする */
+    /* スマホではスキルカードの最小幅を確保して見やすい2列に近づける */
     .grid {
-        grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+        grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
         gap: 8px;
     }
 
@@ -42,14 +63,28 @@ body {
         padding: 8px;
     }
 
-    /* スマホではミニオンカードを2列に揃える */
+    /* ミニオンチェッカーのスマホ調整 */
+    .minion-controls {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .minion-controls input,
+    .minion-controls select {
+        width: 100%;
+    }
+
     .minion-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
         gap: 8px;
     }
 
     .minion-card {
         padding: 10px;
+    }
+
+    .minion-io-buttons {
+        flex-direction: column;
     }
 }
 
@@ -96,6 +131,34 @@ a:hover {
     text-decoration: none;
 }
 
+/* バージョン選択 */
+.version-select-grid {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.version-card {
+    flex: 1;
+    padding: 20px;
+    background-color: #222;
+    border: 1px solid #444;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.version-card h3 {
+    margin: 0;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.version-card.disabled {
+    opacity: 0.6;
+    color: #888;
+    cursor: default;
+}
+
 /* ジョブ一覧 */
 .job-grid {
     display: flex;
@@ -105,7 +168,9 @@ a:hover {
 }
 
 .job-card {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
     padding: 8px 16px;
     background-color: #222;
     border: 1px solid #444;
@@ -430,13 +495,61 @@ rt {
     cursor: not-allowed;
 }
 
-/* 結果表示エリア */
+/* 結果表示エリア（スマホ・PC両対応） */
 .minigame-result {
-    margin-top: 14px;
-    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 16px;
+    padding: 12px;
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 6px;
+    font-size: 16px;
     font-weight: bold;
     color: #4da6ff;
-    min-height: 27px;
+    min-height: 76px; /* 回転中〜結果表示まで高さを固定してガタつき防止 */
+}
+
+.gacha-label {
+    font-size: 13px;
+    color: #aaa;
+    font-weight: bold;
+}
+
+.gacha-job-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.gacha-job-icon {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.gacha-job-name {
+    font-size: 18px;
+    font-weight: bold;
+    white-space: nowrap; /* PC・標準幅ではジョブ名の途中改行を防ぐ */
+}
+
+@media (max-width: 480px) {
+    .minigame-section {
+        padding: 16px 12px; /* スマホ時は内側の余白を少し詰めて横幅を確保 */
+    }
+
+    .gacha-job-name {
+        font-size: 15px;
+        white-space: normal; /* 極小画面で横はみ出しする場合は自然な折り返しを許可 */
+        text-align: center;
+    }
 }
 
 /* 木人連打ゲームのレイアウト調整 */
@@ -567,195 +680,14 @@ rt {
 }
 
 /* ==========================================
-   ミニオン所持チェッカーのスタイル
+   ミニオンコレクションチェッカーのスタイル
 ========================================== */
 .minion-summary {
-    background-color: #222;
-    border: 1px solid #444;
-    border-radius: 6px;
-    padding: 16px;
-    margin-bottom: 16px;
-}
-
-.minion-stats-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-bottom: 10px;
-    font-weight: bold;
-}
-
-.minion-rate {
-    color: #4da6ff;
-    font-size: 18px;
-}
-
-.progress-track {
-    width: 100%;
-    height: 10px;
-    background-color: #1a1a1a;
-    border: 1px solid #333;
-    border-radius: 999px;
-    overflow: hidden;
-}
-
-.progress-fill {
-    height: 100%;
-    width: 0%;
-    background-color: #4da6ff;
-    transition: width 0.25s ease;
-}
-
-.minion-toolbar {
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
     align-items: center;
     justify-content: space-between;
-    background-color: #222;
-    border: 1px solid #444;
-    border-radius: 6px;
-    padding: 12px;
-    margin-bottom: 16px;
-}
-
-.filter-group {
-    display: flex;
-    gap: 8px;
-    flex-wrap: wrap;
-}
-
-.filter-btn {
-    padding: 6px 12px;
-    font-size: 13px;
-    font-weight: bold;
-    background-color: #1a1a1a;
-    color: #ccc;
-    border: 1px solid #444;
-    border-radius: 4px;
-    cursor: pointer;
-}
-
-.filter-btn.active {
-    background-color: #4da6ff;
-    color: #1a1a1a;
-    border-color: #4da6ff;
-}
-
-.search-input {
-    flex: 1;
-    min-width: 180px;
-    padding: 6px 10px;
-    font-size: 13px;
-    background-color: #1a1a1a;
-    color: #e0e0e0;
-    border: 1px solid #444;
-    border-radius: 4px;
-}
-
-.minion-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
     gap: 12px;
-}
-
-.minion-card {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 8px;
-    padding: 12px;
-    background-color: #222;
-    border: 1px solid #444;
-    border-radius: 6px;
-    cursor: pointer;
-    user-select: none;
-    transition: transform 0.12s ease, border-color 0.15s ease, opacity 0.15s ease;
-}
-
-.minion-card:hover {
-    transform: translateY(-2px);
-    border-color: #4da6ff;
-}
-
-.minion-card.owned {
-    border-color: #2ecc71;
-    background-color: #1e2a24;
-}
-
-.minion-card.unowned {
-    opacity: 0.65;
-}
-
-.minion-card-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 6px;
-}
-
-.minion-status-badge {
-    font-size: 11px;
-    font-weight: bold;
-    padding: 2px 6px;
-    border-radius: 4px;
-}
-
-.minion-card.owned .minion-status-badge {
-    background-color: #2ecc71;
-    color: #111;
-}
-
-.minion-card.unowned .minion-status-badge {
-    background-color: #333;
-    color: #bbb;
-}
-
-.minion-category {
-    font-size: 11px;
-    color: #aaa;
-}
-
-.minion-name {
-    font-size: 14px;
-    font-weight: bold;
-    color: #fff;
-}
-
-.minion-source {
-    font-size: 11px;
-    color: #bbb;
-    line-height: 1.4;
-}
-
-.utility-actions {
-    display: flex;
-    gap: 8px;
-    flex-wrap: wrap;
-    margin-top: 16px;
-}
-
-.sub-btn {
-    padding: 6px 12px;
-    font-size: 12px;
-    background-color: #222;
-    color: #ccc;
-    border: 1px solid #444;
-    border-radius: 4px;
-    cursor: pointer;
-}
-
-.sub-btn:hover {
-    border-color: #4da6ff;
-    color: #fff;
-}
-
-/* ==========================================
-   ミニオンチェッカー拡張UI（一括判定・詳細フィルター・マケボバッジ）
-========================================== */
-.bulk-import-box {
     background-color: #222;
     border: 1px solid #444;
     border-radius: 6px;
@@ -763,113 +695,232 @@ rt {
     margin-bottom: 16px;
 }
 
-.bulk-import-box summary {
+.minion-progress-text {
+    font-size: 15px;
     font-weight: bold;
-    font-size: 14px;
-    color: #4da6ff;
-    cursor: pointer;
-    user-select: none;
+    color: #e0e0e0;
 }
 
-.bulk-import-body {
-    margin-top: 12px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
-
-.bulk-import-help {
-    font-size: 12px;
-    color: #bbb;
-    line-height: 1.5;
-    margin: 0;
-}
-
-.bulk-textarea {
+.minion-progress-bar {
     width: 100%;
-    box-sizing: border-box;
-    min-height: 110px;
-    padding: 10px;
+    height: 10px;
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 999px;
+    overflow: hidden;
+    margin-top: 8px;
+}
+
+.minion-progress-fill {
+    height: 100%;
+    width: 0%;
+    background-color: #4da6ff;
+    transition: width 0.25s ease;
+}
+
+/* 検索・入手区分・マケボ可否フィルター */
+.minion-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    background-color: #222;
+    border: 1px solid #444;
+    border-radius: 6px;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    font-size: 13px;
+}
+
+.minion-controls label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #aaa;
+}
+
+.minion-controls input[type="search"],
+.minion-controls input[type="text"],
+.minion-controls select {
     background-color: #1a1a1a;
     color: #e0e0e0;
     border: 1px solid #444;
     border-radius: 4px;
+    padding: 6px 10px;
     font-size: 13px;
+}
+
+.minion-controls input[type="search"]:focus,
+.minion-controls input[type="text"]:focus,
+.minion-controls select:focus {
+    outline: none;
+    border-color: #4da6ff;
+}
+
+/* ロドスト一括コピペ・バックアップ/復元パネル */
+.minion-panel {
+    background-color: #222;
+    border: 1px solid #444;
+    border-radius: 6px;
+    padding: 14px 16px;
+    margin-bottom: 18px;
+}
+
+.minion-panel h3 {
+    margin: 0 0 8px 0;
+    font-size: 15px;
+    color: #e0e0e0;
+}
+
+.minion-panel p {
+    margin: 0 0 10px 0;
+    font-size: 12px;
+    color: #aaa;
+    line-height: 1.5;
+}
+
+.minion-paste-area {
+    width: 100%;
+    min-height: 110px;
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+    border: 1px solid #444;
+    border-radius: 4px;
+    padding: 10px;
+    font-size: 12px;
+    line-height: 1.5;
+    box-sizing: border-box;
     resize: vertical;
 }
 
-.bulk-actions {
+.minion-paste-area:focus {
+    outline: none;
+    border-color: #4da6ff;
+}
+
+.minion-io-buttons {
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
     gap: 10px;
+    margin-top: 10px;
 }
 
-.bulk-status-msg {
-    font-size: 12px;
-    color: #2ecc71;
-    font-weight: bold;
-}
-
-.toolbar-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    align-items: center;
-    justify-content: space-between;
-    width: 100%;
-}
-
-.filter-select {
-    padding: 6px 10px;
+.minion-btn {
+    padding: 8px 14px;
     font-size: 13px;
+    font-weight: bold;
     background-color: #1a1a1a;
-    color: #e0e0e0;
-    border: 1px solid #444;
+    color: #4da6ff;
+    border: 1px solid #4da6ff;
     border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.minion-btn:hover {
+    background-color: #4da6ff;
+    color: #1a1a1a;
+}
+
+.minion-btn.secondary {
+    color: #e0e0e0;
+    border-color: #666;
+}
+
+.minion-btn.secondary:hover {
+    background-color: #333;
+    color: #ffffff;
+    border-color: #888;
+}
+
+.minion-status-msg {
+    margin-top: 8px;
+    font-size: 12px;
+    color: #4da6ff;
+    min-height: 18px;
+}
+
+/* ミニオンカード一覧 */
+.minion-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.minion-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+    background-color: #222;
+    border: 1px solid #444;
+    border-radius: 6px;
+    padding: 12px;
+    cursor: pointer;
+    transition: border-color 0.2s, background-color 0.2s, opacity 0.2s;
+}
+
+.minion-card:hover {
+    border-color: #4da6ff;
+    background-color: #282828;
+}
+
+.minion-card.owned {
+    border-color: #2a6;
+    background-color: #1e2a24;
+}
+
+.minion-card-top {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.minion-card-top input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #2a6;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.minion-name {
+    font-size: 14px;
+    font-weight: bold;
+    color: #e0e0e0;
+    line-height: 1.35;
+    word-break: break-word;
 }
 
 .minion-badges {
     display: flex;
-    align-items: center;
-    gap: 4px;
     flex-wrap: wrap;
+    gap: 6px;
+    font-size: 11px;
 }
 
-.market-badge {
-    font-size: 10px;
-    font-weight: bold;
+.minion-badge {
     padding: 2px 6px;
-    border-radius: 4px;
+    border-radius: 3px;
+    background-color: #1a1a1a;
+    border: 1px solid #444;
+    color: #ccc;
 }
 
-.market-badge.tradeable {
-    background-color: rgba(241, 196, 15, 0.18);
-    color: #f1c40f;
-    border: 1px solid rgba(241, 196, 15, 0.5);
+.minion-badge.tradeable {
+    border-color: #2a6;
+    color: #6ee7a0;
 }
 
-.market-badge.untradeable {
-    background-color: #2a2a2a;
-    color: #888;
-    border: 1px solid #3a3a3a;
+.minion-badge.untradeable {
+    border-color: #555;
+    color: #999;
 }
 
-.minion-source-type {
+.minion-source {
     font-size: 11px;
-    color: #4da6ff;
-    font-weight: bold;
-}
-
-.minion-source-detail {
-    font-size: 11px;
-    color: #bbb;
-    line-height: 1.45;
-}
-
-@media (max-width: 768px) {
-    .filter-select,
-    .search-input {
-        width: 100%;
-    }
+    color: #aaa;
+    line-height: 1.4;
+    word-break: break-word;
 }
