@@ -1,0 +1,38 @@
+[
+  {
+    "id": "wind-up-cursor",
+    "name": "マメット・カーソル",
+    "category": "クリスタル",
+    "source": "クエスト / 初期・各種コンテンツ"
+  },
+  {
+    "id": "mammet-001",
+    "name": "マメット001",
+    "category": "マメット",
+    "source": "サブクエスト"
+  },
+  {
+    "id": "wind-up-dodo",
+    "name": "タイニー・ドードー",
+    "category": "動物",
+    "source": "クラフト / 調達"
+  },
+  {
+    "id": "fat-cat",
+    "name": "ファットキャット",
+    "category": "動物",
+    "source": "無人島 / 交換・ドロップ"
+  },
+  {
+    "id": "wind-up-namazu",
+    "name": "マメット・ナマズオ",
+    "category": "蛮族・友好部族",
+    "source": "友好部族クエスト"
+  },
+  {
+    "id": "wind-up-alpha",
+    "name": "マメット・アルファ",
+    "category": "ストーリー・討滅",
+    "source": "レイド / 交換"
+  }
+]

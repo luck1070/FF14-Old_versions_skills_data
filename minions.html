@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FF14 ミニオン所持チェッカー</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="back-link">← トップへ戻る</a>
+    <h1>FF14 ミニオン所持チェッカー</h1>
+  </header>
+
+  <main class="container">
+    <!-- 所持状況サマリー -->
+    <section class="minion-summary" aria-label="所持状況サマリー">
+      <div class="minion-stats-top">
+        <span id="minion-count-text">所持：0 / 0</span>
+        <span id="minion-rate-text" class="minion-rate">0.0%</span>
+      </div>
+      <div class="progress-track">
+        <div id="minion-progress-fill" class="progress-fill"></div>
+      </div>
+    </section>
+
+    <!-- ロドストテキスト一括取り込み -->
+    <details class="bulk-import-box">
+      <summary>📋 ロドストのミニオン一覧テキストから一括で所持チェックする</summary>
+      <div class="bulk-import-body">
+        <p class="bulk-import-help">
+1. The Lodestone のマイキャラクター →「ミニオン」ページを開きます。<br>
+2. ページ内のミニオン一覧を範囲選択（または全選択 Ctrl+A）してコピーし、下の欄に貼り付けて「一括反映する」を押してください。
+        </p>
+        <textarea
+          id="bulk-paste-input"
+          class="bulk-textarea"
+          placeholder="ここにロドストからコピーしたテキストをそのまま貼り付けてください..."
+        ></textarea>
+        <div class="bulk-actions">
+          <button type="button" id="bulk-apply-btn" class="minigame-btn">一括反映する</button>
+          <button type="button" id="bulk-clear-btn" class="sub-btn">入力欄をクリア</button>
+          <span id="bulk-status-msg" class="bulk-status-msg" aria-live="polite"></span>
+        </div>
+      </div>
+    </details>
+
+    <!-- 絞り込み・検索ツールバー -->
+    <section class="minion-toolbar" aria-label="表示フィルターと検索">
+      <div class="toolbar-row">
+        <div class="filter-group" role="group" aria-label="所持状態フィルター">
+          <button type="button" class="filter-btn active" data-owned-filter="all">すべて</button>
+          <button type="button" class="filter-btn" data-owned-filter="owned">所持済み</button>
+          <button type="button" class="filter-btn" data-owned-filter="unowned">未所持</button>
+        </div>
+
+        <div class="filter-group">
+          <select id="source-type-select" class="filter-select" aria-label="入手区分で絞り込み">
+            <option value="all">入手区分：すべて</option>
+          </select>
+
+          <select id="market-select" class="filter-select" aria-label="マケボ取引可否で絞り込み">
+            <option value="all">マケボ：すべて</option>
+            <option value="tradeable">マケボ出品可のみ</option>
+            <option value="untradeable">マケボ出品不可のみ</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="toolbar-row">
+        <input
+          type="search"
+          id="minion-search"
+          class="search-input"
+          placeholder="ミニオン名・入手条件で検索..."
+          aria-label="ミニオン名・入手条件で検索"
+        >
+      </div>
+    </section>
+
+    <!-- ミニオン一覧グリッド -->
+    <section id="minion-grid" class="minion-grid" aria-live="polite"></section>
+
+    <!-- データ管理・バックアップ/復元・注意点 -->
+    <details class="bulk-import-box" style="margin-top: 20px;">
+      <summary>💾 所持データのバックアップ・復元・保存時の注意点</summary>
+      <div class="bulk-import-body">
+        <p class="bulk-import-help">
+          ・データはブラウザの <code>localStorage</code> に自動保存されます。<br>
+          ・別のブラウザや端末へ引き継ぎたい場合は、「現在のデータをコピー」で控えたテキストを貼り付けて「テキストから復元」を押してください（復元時は現在のチェックを上書きします）。<br>
+          ・ブラウザのサイトデータ削除やシークレットウィンドウ利用時はデータが消える場合があります。
+        </p>
+        <textarea
+          id="backup-json-area"
+          class="bulk-textarea"
+          placeholder='例: ["wind-up-cursor","fat-cat"]（ここにコピーしたバックアップ文字列を貼り付けて復元できます）'
+        ></textarea>
+        <div class="bulk-actions">
+          <button type="button" id="export-data-btn" class="sub-btn">現在のデータをコピー</button>
+          <button type="button" id="import-data-btn" class="minigame-btn">テキストから復元</button>
+          <button type="button" id="reset-owned-btn" class="sub-btn">所持チェックをすべて解除</button>
+          <span id="backup-status-msg" class="bulk-status-msg" aria-live="polite"></span>
+        </div>
+      </div>
+    </details>
+  </main>
+
+  <footer style="margin-top: 60px; padding: 20px 16px; border-top: 1px solid #2d3345; text-align: center; font-size: 11px; color: #9ba8b7;">
+    <p>記載されている会社名・製品名・システム名などは、各社の商標、または登録商標です。</p>
+    <p style="margin-top: 4px;">&copy; SQUARE ENIX</p>
+  </footer>
+
+  <script>
+    const STORAGE_KEY = "ff14_owned_minions_v1";
+    const DATA_URL = "data/minions.json";
+
+    let minions = [];
+    let ownedSet = new Set();
+    let ownedFilter = "all";
+    let sourceTypeFilter = "all";
+    let marketFilter = "all";
+    let searchQuery = "";
+
+    function normalizeText(str) {
+      return String(str || "")
+        .normalize("NFKC")
+        .replace(/[\s\u3000・･\-‐‑‒–—―'’"”]/g, "")
+        .toLowerCase();
+    }
+
+    function loadOwnedIds() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return new Set();
+        const parsed = JSON.parse(raw);
+        return Array.isArray(parsed) ? new Set(parsed) : new Set();
+      } catch (e) {
+        console.error("所持データの読み込みに失敗しました:", e);
+        return new Set();
+      }
+    }
+
+    function saveOwnedIds() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify([...ownedSet]));
+      } catch (e) {
+        console.error("所持データの保存に失敗しました:", e);
+      }
+    }
+
+    function populateSourceTypeOptions() {
+      const select = document.getElementById("source-type-select");
+      const types = [...new Set(minions.map(m => m.sourceType).filter(Boolean))];
+      types.forEach(type => {
+        const opt = document.createElement("option");
+        opt.value = type;
+        opt.textContent = `入手区分：${type}`;
+        select.appendChild(opt);
+      });
+    }
+
+    function toggleMinion(id) {
+      if (ownedSet.has(id)) {
+        ownedSet.delete(id);
+      } else {
+        ownedSet.add(id);
+      }
+      saveOwnedIds();
+      renderSummary();
+      renderMinions();
+    }
+
+    function applyBulkPaste() {
+      const textarea = document.getElementById("bulk-paste-input");
+      const statusMsg = document.getElementById("bulk-status-msg");
+      const rawText = textarea.value.trim();
+
+      if (!rawText) {
+        statusMsg.style.color = "#ff6b6b";
+        statusMsg.textContent = "テキストが入力されていません。";
+        return;
+      }
+
+      const normalizedInput = normalizeText(rawText);
+      let matchedTotal = 0;
+      let newlyAdded = 0;
+
+      minions.forEach(item => {
+        const normalizedName = normalizeText(item.name);
+        if (normalizedName && normalizedInput.includes(normalizedName)) {
+          matchedTotal++;
+          if (!ownedSet.has(item.id)) {
+            ownedSet.add(item.id);
+            newlyAdded++;
+          }
+        }
+      });
+
+      saveOwnedIds();
+      renderSummary();
+      renderMinions();
+
+      if (matchedTotal === 0) {
+        statusMsg.style.color = "#f1c40f";
+        statusMsg.textContent = "一致するミニオン名が見つかりませんでした。コピー範囲を確認してください。";
+      } else {
+        statusMsg.style.color = "#2ecc71";
+        statusMsg.textContent = `${matchedTotal}件一致（新規に${newlyAdded}件を所持済みに追加しました）`;
+      }
+    }
+
+    async function exportOwnedData() {
+      const area = document.getElementById("backup-json-area");
+      const statusMsg = document.getElementById("backup-status-msg");
+      const jsonText = JSON.stringify([...ownedSet]);
+      area.value = jsonText;
+
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(jsonText);
+          statusMsg.style.color = "#2ecc71";
+          statusMsg.textContent = "現在の所持データをクリップボードにコピーしました。";
+        } else {
+          area.select();
+          statusMsg.style.color = "#4da6ff";
+          statusMsg.textContent = "テキスト欄に表示しました。手動でコピーしてください。";
+        }
+      } catch (e) {
+        area.select();
+        statusMsg.style.color = "#4da6ff";
+        statusMsg.textContent = "テキスト欄に表示しました。手動でコピーしてください。";
+      }
+    }
+
+    function importOwnedData() {
+      const area = document.getElementById("backup-json-area");
+      const statusMsg = document.getElementById("backup-status-msg");
+      const raw = area.value.trim();
+
+      if (!raw) {
+        statusMsg.style.color = "#ff6b6b";
+        statusMsg.textContent = "復元するデータを貼り付けてください。";
+        return;
+      }
+
+      try {
+        const parsed = JSON.parse(raw);
+        if (!Array.isArray(parsed)) {
+          throw new Error("配列形式ではありません");
+        }
+
+        const validIdSet = new Set(minions.map(m => m.id));
+        const restoredIds = parsed.filter(id => typeof id === "string" && validIdSet.has(id));
+
+        if (!confirm(`現在の所持チェックを ${restoredIds.length} 件のデータで上書き復元しますか？`)) {
+          return;
+        }
+
+        ownedSet = new Set(restoredIds);
+        saveOwnedIds();
+        renderSummary();
+        renderMinions();
+
+        statusMsg.style.color = "#2ecc71";
+        statusMsg.textContent = `${restoredIds.length}件の所持データを復元しました。`;
+      } catch (e) {
+        console.error("復元に失敗しました:", e);
+        statusMsg.style.color = "#ff6b6b";
+        statusMsg.textContent = "データ形式が正しくありません。コピーしたJSON配列をそのまま貼り付けてください。";
+      }
+    }
+
+    function renderSummary() {
+      const total = minions.length;
+      const ownedCount = minions.filter(m => ownedSet.has(m.id)).length;
+      const rate = total > 0 ? ((ownedCount / total) * 100).toFixed(1) : "0.0";
+
+      document.getElementById("minion-count-text").textContent = `所持：${ownedCount} / ${total}`;
+      document.getElementById("minion-rate-text").textContent = `${rate}%`;
+      document.getElementById("minion-progress-fill").style.width = `${rate}%`;
+    }
+
+    function renderMinions() {
+      const grid = document.getElementById("minion-grid");
+      const q = searchQuery.trim().toLowerCase();
+
+      const filtered = minions.filter(item => {
+        const isOwned = ownedSet.has(item.id);
+        if (ownedFilter === "owned" && !isOwned) return false;
+        if (ownedFilter === "unowned" && isOwned) return false;
+
+        if (sourceTypeFilter !== "all" && item.sourceType !== sourceTypeFilter) {
+          return false;
+        }
+
+        if (marketFilter === "tradeable" && !item.tradeable) return false;
+        if (marketFilter === "untradeable" && item.tradeable) return false;
+
+        if (q) {
+          const target = `${item.name} ${item.sourceType || ""} ${item.sourceDetail || ""}`.toLowerCase();
+          if (!target.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `<p class="no-data">条件に一致するミニオンがありません。</p>`;
+        return;
+      }
+
+      grid.innerHTML = "";
+      filtered.forEach(item => {
+        const isOwned = ownedSet.has(item.id);
+        const card = document.createElement("article");
+        card.className = `minion-card ${isOwned ? "owned" : "unowned"}`;
+        card.setAttribute("role", "button");
+        card.setAttribute("tabindex", "0");
+        card.setAttribute("aria-pressed", String(isOwned));
+
+        const marketHtml = item.tradeable
+          ? `<span class="market-badge tradeable">マケボ可</span>`
+          : `<span class="market-badge untradeable">マケボ不可</span>`;
+
+        card.innerHTML = `
+          <div>
+            <div class="minion-card-top">
+              <div class="minion-badges">
+                <span class="minion-status-badge">${isOwned ? "所持済み" : "未所持"}</span>
+                ${marketHtml}
+              </div>
+              <span class="minion-source-type">${escapeHtml(item.sourceType || "その他")}</span>
+            </div>
+            <div class="minion-name" style="margin-top: 8px;">${escapeHtml(item.name)}</div>
+          </div>
+          <div class="minion-source-detail">${escapeHtml(item.sourceDetail || "入手条件未設定")}</div>
+        `;
+
+        const handleToggle = () => toggleMinion(item.id);
+        card.addEventListener("click", handleToggle);
+        card.addEventListener("keydown", e => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            handleToggle();
+          }
+        });
+
+        grid.appendChild(card);
+      });
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    document.querySelectorAll("[data-owned-filter]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-owned-filter]").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        ownedFilter = btn.dataset.ownedFilter;
+        renderMinions();
+      });
+    });
+
+    document.getElementById("source-type-select").addEventListener("change", e => {
+      sourceTypeFilter = e.target.value;
+      renderMinions();
+    });
+
+    document.getElementById("market-select").addEventListener("change", e => {
+      marketFilter = e.target.value;
+      renderMinions();
+    });
+
+    document.getElementById("minion-search").addEventListener("input", e => {
+      searchQuery = e.target.value;
+      renderMinions();
+    });
+
+    document.getElementById("bulk-apply-btn").addEventListener("click", applyBulkPaste);
+
+    document.getElementById("bulk-clear-btn").addEventListener("click", () => {
+      document.getElementById("bulk-paste-input").value = "";
+      document.getElementById("bulk-status-msg").textContent = "";
+    });
+
+    document.getElementById("export-data-btn").addEventListener("click", exportOwnedData);
+    document.getElementById("import-data-btn").addEventListener("click", importOwnedData);
+
+    document.getElementById("reset-owned-btn").addEventListener("click", () => {
+      if (ownedSet.size === 0) return;
+      if (confirm("所持チェックをすべて解除しますか？")) {
+        ownedSet.clear();
+        saveOwnedIds();
+        renderSummary();
+        renderMinions();
+      }
+    });
+
+    async function init() {
+      ownedSet = loadOwnedIds();
+      try {
+        const res = await fetch(DATA_URL);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        minions = Array.isArray(data) ? data : (data.minions || []);
+        populateSourceTypeOptions();
+        renderSummary();
+        renderMinions();
+      } catch (err) {
+        console.error("ミニオンデータの取得に失敗しました:", err);
+        document.getElementById("minion-grid").innerHTML =
+          `<p class="no-data">data/minions.json を読み込めませんでした。Live Server等のローカルサーバー経由で開いてください。</p>`;
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
