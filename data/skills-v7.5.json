@@ -1561,7 +1561,7 @@
                 "description": "戦闘中の敵から自身に向けられる敵視を非常に大きく上昇させる。\n再使用で解除する。\n効果時間：永続"
             },
             {
-                "id": "Release_Royal_Guard",
+                "id": "release_royal_guard",
                 "name": "ロイヤルガード解除",
                 "level": 10,
                 "type": "ogcd",
